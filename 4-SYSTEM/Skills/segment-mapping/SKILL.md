@@ -115,6 +115,48 @@ Afterwards check the texts aligned to it: the re-sent alignment is the *live* on
 through the map; if a translation note's own pairs differ, `push --only alignment` makes it
 the note's.
 
+## Translations and commentaries: take the root's references
+
+A translation aligned 1:1 to its root (its block *i* renders root block *i*) should carry the
+root's block ids. When the root was renumbered (`1` -> `0-1`) and the translation was not, the
+library pairs them by position (`1 -> 0-1`) and nothing is broken, but the ids differ.
+`renumber_to_root.py` renames the translation's references to the root's, through the live
+alignment, content and boundaries untouched (method `renumber`, 1:1 by span):
+
+```
+python 4-SYSTEM/Skills/segment-mapping/scripts/renumber_to_root.py <notes or folders> --env dev                 # dry run
+python 4-SYSTEM/Skills/segment-mapping/scripts/renumber_to_root.py <notes or folders> --env dev --map --yes     # library
+python 4-SYSTEM/Skills/segment-mapping/scripts/renumber_to_root.py <notes or folders> --notes [--env prod] --yes  # the notes' ^anchors
+```
+
+- Library: per note, the map translation ref -> root ref comes from the live alignment (this
+  edition -> root) and must be 1:1 and cover every segment, else the note is skipped with the
+  reason. Snapshot (old ids, alignments, annotations) -> DELETE -> POST the same segments with
+  the root's references -> new ids -> alignments re-sent -> TOC / yigchungs / durchens /
+  footnotes checked (re-posted from the snapshot if gone). Same ledger map and, with `--map`,
+  the same `segment-id-maps/<note>.json` as `replace`. Prod needs `--confirm prod`, and
+  `--map`/`--no-map` after asking.
+- Types follow the root: each segment takes its root segment's type (a root colophon retyped
+  `back_matter` carries its translations along). A translation whose references already match
+  but whose types differ is sent too (method `identical`: same ids map 1:1).
+- `--from-note`: when the root is split (or merged), split the translation the same way. First
+  split the translation note's block like the root's (each block keeps its `>` quote of the
+  root lines), then this re-segments the live translation along the note's blocks: content
+  untouched, the note's lines must equal the live lines in order (else skipped), references
+  from the note, types from the root, and the alignment to the root rebuilt 1:1 by reference
+  (the new part included). The map is judged by exact character overlap (same content), one
+  new segment per old one, a split to its first part. Kind `resegment-to-note` in the ledger.
+- A run stopped after the DELETE (a dev 502 on the POST) leaves the ledger map at status
+  `segmentation deleted`; the next `--yes` run resumes it from the snapshot (POST onward)
+  before planning anything else.
+- `--notes`: rewrites the body anchors `^1` -> `^0-1` (headings untouched), only when the
+  note's anchors are exactly the live references; run once (the notes are shared by every
+  environment), with the map from prod's alignment.
+- Do it only for roots whose segmentation is final: a root still `resegment-needed` changes
+  again, and its translations go with it.
+- These translation notes are not in the shared linter's format, so `library.py translation`
+  cannot build them; this script needs no parser (it renames what is live).
+
 ## Rules
 
 - Ask whether the map is needed before every send (`--map` / `--no-map`).
