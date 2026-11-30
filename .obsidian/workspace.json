@@ -199,8 +199,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9c7ec04c4e7073cc",
+  "active": "cbf0e09142ce0e65",
   "lastOpenFiles": [
+    "1-SOURCES/Audio/ཕ་དམ་པ་སངས་རྒྱས་ཀྱི་ཞལ་གདམས་དིང་རི་བརྒྱ་རྩ་མ་བཞུགས་སོ།/otr/།ཕ་དམ་པ་སངས་རྒྱས་ཀྱི་ཞལ་གདམས་དིང་རི་བརྒྱ་རྩ་མ་བཞུགས་སོ།།.otr",
+    "1-SOURCES/Audio/ཕ་དམ་པ་སངས་རྒྱས་ཀྱི་ཞལ་གདམས་དིང་རི་བརྒྱ་རྩ་མ་བཞུགས་སོ།/otr",
+    "1-SOURCES/Audio/དུས་མཁྱེན་གྱི་རྣམ་ཐར་བསྟོད་པ།/otr/དུས་མཁྱེན་གྱི་རྣམ་ཐར་བསྟོད་པ།.otr",
+    "1-SOURCES/Audio/དུས་མཁྱེན་གྱི་རྣམ་ཐར་བསྟོད་པ།/otr",
     "0-INBOX/Text 1/སྐལ་བཟང་སངས་རྒྱས་སྟོང་གི་བསྟོད་པ།.md",
     "0-INBOX/Text 1/སྐུ་གསུམ་ཞིང་ཁམས་སྦྱོང་བའི་གསོལ་འདེབས་སྨོན་ལམ།.md",
     "0-INBOX/Text 1/སྐུ་ལྔའི་གསེར་སྐྱེམས།.md",
@@ -226,16 +230,12 @@
     "0-INBOX/Text 2/སྐྱབས་མགོན་རཏྣ་བཛྲ་རིན་པོ་ཆེའི་ཞབས་བརྟན་དྲང་སྲོང་གྲུབ་པའི་བདེན་ཚིག.md",
     "0-INBOX/Text 1/ལམ་རིམ་ཉམས་མགུར་བཞུགས་སོ། །.md",
     "0-INBOX/Text 1/ལུམྦི་ནཱི་ལ་བསྟོད་པ་པདྨ་དཀར་པོ།.md",
-    "0-INBOX/Text 1/ལོ་ཆེན་གྲགས་པ་རྒྱལ་མཚན་ལ་གདུང་དབྱངས་ཀྱི་བསྟོད་པ་དད་པའི་མེ་ཏོག.md",
     "4-SYSTEM/reports/dev/segment-id-maps/ཨོ་རྒྱན་རིན་པོ་ཆེའི་ཞལ་ཆེམས་གསོལ་འདེབས་བཞུགས༔.json",
     "4-SYSTEM/reports/dev/segment-id-maps/ཨོ་རྒྱན་རིན་པོ་ཆེའི་ཞལ་ཆེམས་གསོལ་འདེབས་བཞུགས༔.detail.json",
     "4-SYSTEM/reports/dev/segment-id-maps/ཨོ་རྒྱན་རིན་པོ་ཆེའི་ཞལ་ཆེམས་གསོལ་འདེབས་བཞུགས༔-zh.json",
     "4-SYSTEM/reports/dev/segment-id-maps/ཨོ་རྒྱན་རིན་པོ་ཆེའི་ཞལ་ཆེམས་གསོལ་འདེབས་བཞུགས༔-zh.detail.json",
     "4-SYSTEM/reports/dev/segment-id-maps/ཨོ་རྒྱན་རིན་པོ་ཆེའི་ཞལ་ཆེམས་གསོལ་འདེབས་བཞུགས༔-vi.json",
     "4-SYSTEM/reports/dev/segment-id-maps/ཨོ་རྒྱན་རིན་པོ་ཆེའི་ཞལ་ཆེམས་གསོལ་འདེབས་བཞུགས༔-vi.detail.json",
-    "4-SYSTEM/reports/dev/segment-id-maps/ཨོ་རྒྱན་རིན་པོ་ཆེའི་ཞལ་ཆེམས་གསོལ་འདེབས་བཞུགས༔-ne.json",
-    "4-SYSTEM/reports/dev/segment-id-maps/ཨོ་རྒྱན་རིན་པོ་ཆེའི་ཞལ་ཆེམས་གསོལ་འདེབས་བཞུགས༔-ne.detail.json",
-    "4-SYSTEM/reports/dev/segment-id-maps/ཨོ་རྒྱན་རིན་པོ་ཆེའི་ཞལ་ཆེམས་གསོལ་འདེབས་བཞུགས༔-mn.json",
-    "4-SYSTEM/reports/dev/segment-id-maps/ཨོ་རྒྱན་རིན་པོ་ཆེའི་ཞལ་ཆེམས་གསོལ་འདེབས་བཞུགས༔-hi.json"
+    "4-SYSTEM/reports/dev/segment-id-maps/ཨོ་རྒྱན་རིན་པོ་ཆེའི་ཞལ་ཆེམས་གསོལ་འདེབས་བཞུགས༔-ne.json"
   ]
 }
