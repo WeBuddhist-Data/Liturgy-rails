@@ -18,13 +18,13 @@ recording_title:
 accompaniment: false
 duration: "00:01:01.78"
 duration_seconds: 61.781
-format: "M4A (ALAC, lossless)"
-codec: "ALAC (Apple Lossless)"
+format: "M4A (AAC)"
+codec: "AAC-LC"
 sample_rate_hz: 48000
 channels: 2
-bit_rate_kbps: 1058
-file_size_bytes: 8168898
-sha256: 223d0907e64c4f0b2f083b2c19a5e612fb1a3029261c2900bdab327a633e30e6
+bit_rate_kbps: 128
+file_size_bytes: 1000832
+sha256: 2bb1a66d76df1c93b43475b7c0d2c3b038c0b5cf9f1b0b6a5ef1a196bfc0aacd
 file_creation_time: "2026-02-04T16:30:32.000000Z"
 testing_audio_id: WOE6I5PW4L0ADJ4i0OLBw
 testing_recording_id: UDFoznYpGp8llyP8sU1nZ
@@ -39,7 +39,7 @@ Uploaded to **testing** (testing.library.webuddhist.com) on 2026-11-23, not to p
 
 | Version    | File | Duration | Format |
 | ---------- | ---- | -------- | ------ |
-| Recitation | `ཚེ་རབས་རྗེས་འཛིན་བཞུགས་སོ།.m4a` | 1:01.78 | M4A / ALAC, 48000 Hz, stereo |
+| Recitation | `ཚེ་རབས་རྗེས་འཛིན་བཞུགས་སོ།.m4a` | 1:01.78 | AAC 128 kbps / 48 kHz, stereo |
 
 ## Recitation
 
