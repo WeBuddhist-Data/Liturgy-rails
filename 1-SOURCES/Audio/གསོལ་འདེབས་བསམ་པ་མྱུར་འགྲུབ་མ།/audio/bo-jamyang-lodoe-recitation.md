@@ -1,6 +1,7 @@
 ---
-title: "གསོལ་འདེབས་བསམ་པ་མྱུར་འགྲུབ་མ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "The Prayer that Swiftly Fulfils All Wishes — recitation by Jamyang Lodoe"
+title:
+  bo: "གསོལ་འདེབས་བསམ་པ་མྱུར་འགྲུབ་མ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "The Prayer that Swiftly Fulfils All Wishes — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -12,6 +13,9 @@ source_description: "Single recording of the recitation of The Prayer that Swift
 recording_date: 2024-02-10
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/གསོལ་འདེབས་བསམ་པ་མྱུར་འགྲུབ་མ།/audio/གསོལ་འདེབས་བསམ་པ་མྱུར་འགྲུབ་མ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:02:34.38"
 duration_seconds: 154.381

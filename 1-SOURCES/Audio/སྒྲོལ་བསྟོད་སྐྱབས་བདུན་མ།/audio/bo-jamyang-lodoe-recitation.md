@@ -1,6 +1,7 @@
 ---
-title: "སྒྲོལ་བསྟོད་སྐྱབས་བདུན་མ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "Prayer to Tārā: A Sevenfold Supplication for Protection — recitation by Jamyang Lodoe"
+title:
+  bo: "སྒྲོལ་བསྟོད་སྐྱབས་བདུན་མ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "Prayer to Tārā: A Sevenfold Supplication for Protection — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -12,6 +13,9 @@ source_description: "Single recording of the recitation of Prayer to Tārā: A S
 recording_date: 2024-02-05
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/སྒྲོལ་བསྟོད་སྐྱབས་བདུན་མ།/audio/སྒྲོལ་བསྟོད་སྐྱབས་བདུན་མ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:02:43.96"
 duration_seconds: 163.969

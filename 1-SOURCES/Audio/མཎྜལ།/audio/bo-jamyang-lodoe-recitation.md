@@ -1,6 +1,7 @@
 ---
-title: "མཎྜལ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "Thirty-Seven Point Maṇḍala Offering — recitation by Jamyang Lodoe"
+title:
+  bo: "མཎྜལ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "Thirty-Seven Point Maṇḍala Offering — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of Thirty-Seven Point Ma
 recording_date: 2024-01-28
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/མཎྜལ།/audio/མཎྜལ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:06:54.81"
 duration_seconds: 414.816

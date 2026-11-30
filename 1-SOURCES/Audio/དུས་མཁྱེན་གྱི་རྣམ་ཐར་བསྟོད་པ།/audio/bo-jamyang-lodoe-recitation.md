@@ -1,6 +1,7 @@
 ---
-title: "དུས་མཁྱེན་གྱི་རྣམ་ཐར་བསྟོད་པ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "Supplication to the Life of the First Karmapa, Dusum Khyenpa — recitation by Jamyang Lodoe"
+title:
+  bo: "དུས་མཁྱེན་གྱི་རྣམ་ཐར་བསྟོད་པ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "Supplication to the Life of the First Karmapa, Dusum Khyenpa — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of Supplication to the L
 recording_date: 2024-01-25
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/དུས་མཁྱེན་གྱི་རྣམ་ཐར་བསྟོད་པ།/audio/དུས་མཁྱེན་གྱི་རྣམ་ཐར་བསྟོད་པ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:05:05.42"
 duration_seconds: 305.429

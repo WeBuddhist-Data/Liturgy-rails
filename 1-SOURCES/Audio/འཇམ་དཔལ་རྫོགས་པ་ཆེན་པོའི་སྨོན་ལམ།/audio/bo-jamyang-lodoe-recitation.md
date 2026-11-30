@@ -1,6 +1,7 @@
 ---
-title: "འཇམ་དཔལ་རྫོགས་པ་ཆེན་པོའི་སྨོན་ལམ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "Great Perfection Mañjuśrī — recitation by Jamyang Lodoe"
+title:
+  bo: "འཇམ་དཔལ་རྫོགས་པ་ཆེན་པོའི་སྨོན་ལམ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "Great Perfection Mañjuśrī — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of Great Perfection Mañ
 recording_date: 2024-02-01
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/འཇམ་དཔལ་རྫོགས་པ་ཆེན་པོའི་སྨོན་ལམ།/audio/འཇམ་དཔལ་རྫོགས་པ་ཆེན་པོའི་སྨོན་ལམ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:08:08.18"
 duration_seconds: 488.187

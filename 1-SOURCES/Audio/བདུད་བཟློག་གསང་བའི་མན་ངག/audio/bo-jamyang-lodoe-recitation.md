@@ -1,6 +1,7 @@
 ---
-title: "བདུད་བཟློག་གསང་བའི་མན་ངག — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "The Secret Pith Instruction for Averting Maras — recitation by Jamyang Lodoe"
+title:
+  bo: "བདུད་བཟློག་གསང་བའི་མན་ངག — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "The Secret Pith Instruction for Averting Maras — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of The Secret Pith Instr
 recording_date: 2024-01-26
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/བདུད་བཟློག་གསང་བའི་མན་ངག/audio/བདུད་བཟློག་གསང་བའི་མན་ངག.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:01:52.73"
 duration_seconds: 112.732

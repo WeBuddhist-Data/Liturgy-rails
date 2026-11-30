@@ -1,6 +1,7 @@
 ---
-title: "ཚེ་རབས་རྗེས་འཛིན་བཞུགས་སོ། — སྐྱོར་མཁན་བློ་བཟང་གཡང་འཛོམས།"
-title_en: "A Prayer to Be Cared For Throughout All My Lives — recitation by Lobsang Yangzom"
+title:
+  bo: "ཚེ་རབས་རྗེས་འཛིན་བཞུགས་སོ། — སྐྱོར་མཁན་བློ་བཟང་གཡང་འཛོམས།"
+  en: "A Prayer to Be Cared For Throughout All My Lives — recitation by Lobsang Yangzom"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -11,6 +12,9 @@ root_text: "[[1-SOURCES/Text/ཚེ་རབས་རྗེས་འཛིན་
 root_text_title: "ཚེ་རབས་རྗེས་འཛིན་བཞུགས་སོ།"
 source_description: "Single recording of the recitation of A Prayer to Be Cared For Throughout All My Lives by Lobsang Yangzom."
 audio_file: "1-SOURCES/Audio/ཚེ་རབས་རྗེས་འཛིན་བཞུགས་སོ།/audio/ཚེ་རབས་རྗེས་འཛིན་བཞུགས་སོ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:01:01.78"
 duration_seconds: 61.781

@@ -143,6 +143,20 @@ def live_segments(host, edition_id, fetch=None):
 
 # ----------------------------------------------------------------- rules
 
+def check_title_keys(title: dict, where: str, r: Report):
+    for k in title:
+        if k == "?":
+            r.error("title-lang", f"{where} is a plain string and lang_tag is not set, so it has no "
+                    "language key: write it as a map (`bo: …`)")
+        elif k not in LANGUAGE_VALUES:
+            r.error("title-lang", f"{where} key {k!r} is not a language code known to the API")
+
+
+def recording_title(rec: an.Recording) -> dict:
+    """The recording's title as written, else one made from its id ("Recitation")."""
+    return dict(rec.title) or {"en": rec.key.replace("-", " ").capitalize()}
+
+
 def check_metadata(n: an.AudioNote, r: Report):
     if str(n.fm.get("file_type", "")).strip() != "audio":
         r.error("file-type", f"file_type is {n.fm.get('file_type')!r}, expected 'audio'")
@@ -150,13 +164,14 @@ def check_metadata(n: an.AudioNote, r: Report):
     # title: LocalizedString keyed by language code
     if not n.title:
         r.warn("title-missing", "no title: the audio is created without one")
-    for k in n.title:
-        if k == "?":
-            r.error("title-lang", "title is set but lang_tag is not, so the title has no language key")
-        elif k not in LANGUAGE_VALUES:
-            r.error("title-lang", f"title key {k!r} is not a language code known to the API")
+    check_title_keys(n.title, "title", r)
+    if n.title and n.language and n.language in LANGUAGE_VALUES and n.language not in n.title:
+        r.error("title-own-lang", f"title has no `{n.language}:` entry, the audio's own language (lang_tag)")
     if n.title and "en" not in n.title:
-        r.warn("title-en", "no English title (title_en, or an `en:` entry in alt_titles)")
+        r.warn("title-en", "no English title: add `en:` to the title map")
+    if n.title_legacy:
+        r.warn("title-form", f"title written the old way ({', '.join(n.title_legacy)}): write one map, "
+               "`title:` with `bo: …` and `en: …` under it")
 
     if not n.language:
         r.warn("language", "no lang_tag: the API will use the recited text's language")
@@ -231,7 +246,11 @@ def check_recordings(n: an.AudioNote, r: Report, *, do_hash, require_file, seen_
         r.error("recording-key", f"recordings share an id: {keys}")
     for rec in n.recordings:
         where = f"recording {rec.key!r}"
-        meta = {"title": {"en": rec.key.replace("-", " ").capitalize()}}
+        meta = {"title": recording_title(rec)}
+        check_title_keys(rec.title, f"{where} title", r)
+        if n.language and n.language in LANGUAGE_VALUES and n.language not in meta["title"]:
+            r.warn("recording-title-lang", f"{where}: title has no `{n.language}:` entry, the audio's own "
+                   "language" + ("" if rec.title else f" (no title written: sent as {meta['title']})"))
         if n.edition_id:
             meta["edition_id"] = n.edition_id
 

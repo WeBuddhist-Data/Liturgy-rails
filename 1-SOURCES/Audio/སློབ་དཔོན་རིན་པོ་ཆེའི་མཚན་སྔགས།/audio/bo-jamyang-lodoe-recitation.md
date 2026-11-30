@@ -1,6 +1,7 @@
 ---
-title: "སློབ་དཔོན་རིན་པོ་ཆེའི་མཚན་སྔགས། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "The Name Mantra of the Precious Master — recitation by Jamyang Lodoe"
+title:
+  bo: "སློབ་དཔོན་རིན་པོ་ཆེའི་མཚན་སྔགས། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "The Name Mantra of the Precious Master — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of The Name Mantra of th
 recording_date: 2024-02-08
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/སློབ་དཔོན་རིན་པོ་ཆེའི་མཚན་སྔགས།/audio/སློབ་དཔོན་རིན་པོ་ཆེའི་མཚན་སྔགས།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:01:15.71"
 duration_seconds: 75.719

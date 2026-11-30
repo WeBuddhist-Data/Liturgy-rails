@@ -1,6 +1,7 @@
 ---
-title: "ལམ་གཙོ་རྣམ་གསུམ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "The Three Principal Aspects of the Path — recitation by Jamyang Lodoe"
+title:
+  bo: "ལམ་གཙོ་རྣམ་གསུམ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "The Three Principal Aspects of the Path — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of The Three Principal A
 recording_date: 2024-02-05
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/ལམ་གཙོ་རྣམ་གསུམ།/audio/ལམ་གཙོ་རྣམ་གསུམ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:07:19.82"
 duration_seconds: 439.824

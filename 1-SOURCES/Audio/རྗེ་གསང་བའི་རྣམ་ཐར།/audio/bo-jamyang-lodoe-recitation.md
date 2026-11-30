@@ -1,6 +1,7 @@
 ---
-title: "རྗེ་གསང་བའི་རྣམ་ཐར། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "Lama Tsongkhapa's Secret Biography — recitation by Jamyang Lodoe"
+title:
+  bo: "རྗེ་གསང་བའི་རྣམ་ཐར། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "Lama Tsongkhapa's Secret Biography — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of Lama Tsongkhapa's Sec
 recording_date: 2024-02-04
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/རྗེ་གསང་བའི་རྣམ་ཐར།/audio/རྗེ་གསང་བའི་རྣམ་ཐར།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:16:42.68"
 duration_seconds: 1002.688

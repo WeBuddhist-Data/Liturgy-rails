@@ -1,5 +1,6 @@
 ---
-title: "སྒྲོལ་མ་ཉེར་གཅིག་ལ་བསྟོད་པ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+title:
+  bo: "སྒྲོལ་མ་ཉེར་གཅིག་ལ་བསྟོད་པ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -12,6 +13,9 @@ source_description: "Single recording of the recitation of སྒྲོལ་མ
 recording_date: 2024-02-05
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/སྒྲོལ་མ་ཉེར་གཅིག་གི་བསྟོད་པ།/audio/སྒྲོལ་མ་ཉེར་གཅིག་ལ་བསྟོད་པ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:23:20.67"
 duration_seconds: 1400.672

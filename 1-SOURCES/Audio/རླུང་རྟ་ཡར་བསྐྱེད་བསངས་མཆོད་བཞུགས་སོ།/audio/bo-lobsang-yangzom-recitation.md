@@ -1,6 +1,7 @@
 ---
-title: "རླུང་རྟ་ཡར་བསྐྱེད་བསངས་མཆོད་བཞུགས་སོ། — སྐྱོར་མཁན་བློ་བཟང་གཡང་འཛོམས།"
-title_en: "Smoke Offering for Raising Windhorse — recitation by Lobsang Yangzom"
+title:
+  bo: "རླུང་རྟ་ཡར་བསྐྱེད་བསངས་མཆོད་བཞུགས་སོ། — སྐྱོར་མཁན་བློ་བཟང་གཡང་འཛོམས།"
+  en: "Smoke Offering for Raising Windhorse — recitation by Lobsang Yangzom"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -11,6 +12,9 @@ root_text: "[[1-SOURCES/Text/རླུང་རྟ་ཡར་བསྐྱེད
 root_text_title: "རླུང་རྟ་ཡར་བསྐྱེད་བསངས་མཆོད་བཞུགས་སོ།"
 source_description: "Single recording of the recitation of Smoke Offering for Raising Windhorse by Lobsang Yangzom."
 audio_file: "1-SOURCES/Audio/རླུང་རྟ་ཡར་བསྐྱེད་བསངས་མཆོད་བཞུགས་སོ།/audio/རླུང་རྟ་ཡར་བསྐྱེད་བསངས་མཆོད་བཞུགས་སོ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:01:55.88"
 duration_seconds: 115.883

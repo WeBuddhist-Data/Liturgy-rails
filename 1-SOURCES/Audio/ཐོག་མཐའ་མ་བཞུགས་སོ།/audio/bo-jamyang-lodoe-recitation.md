@@ -1,7 +1,7 @@
 ---
-title: ཐོག་མཐའ་མ་བཞུགས་སོ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
-alt_titles:
-  - en: A Prayer for the Beginning, Middle, and End of Practice — recitation by Jamyang Lodoe
+title:
+  bo: ཐོག་མཐའ་མ་བཞུགས་སོ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
+  en: A Prayer for the Beginning, Middle, and End of Practice — recitation by Jamyang Lodoe
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -14,6 +14,9 @@ production_software: ZOOM H1essential (field recorder)
 source_description: Single recording of the recitation of A Prayer for the Beginning, Middle, and End of Practice by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-22 (from the BWF tags embedded in the file).
 recordings:
   - id: recitation
+    title:
+      bo: ཞལ་འདོན
+      en: Recitation
     file: 1-SOURCES/Audio/ཐོག་མཐའ་མ་བཞུགས་སོ།/audio/ཐོག་མཐའ་མ་བཞུགས་སོ།.m4a
     version: recitation
     accompaniment: false

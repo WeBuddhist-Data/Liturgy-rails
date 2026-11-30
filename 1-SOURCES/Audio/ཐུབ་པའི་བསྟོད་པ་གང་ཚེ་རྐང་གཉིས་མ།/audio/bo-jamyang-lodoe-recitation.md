@@ -1,7 +1,7 @@
 ---
-title: ཐུབ་པའི་བསྟོད་པ་གང་ཚེ་རྐང་གཉིས་མ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
-alt_titles:
-  - en: Short Praise of the Buddha's Deeds — recitation by Jamyang Lodoe
+title:
+  bo: ཐུབ་པའི་བསྟོད་པ་གང་ཚེ་རྐང་གཉིས་མ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
+  en: Short Praise of the Buddha's Deeds — recitation by Jamyang Lodoe
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -14,6 +14,9 @@ production_software: ZOOM H1essential (field recorder)
 source_description: Single recording of the recitation of the Short Praise of the Buddha's Deeds by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-22 (from the BWF tags embedded in the file).
 recordings:
   - id: recitation
+    title:
+      bo: ཞལ་འདོན
+      en: Recitation
     file: 1-SOURCES/Audio/ཐུབ་པའི་བསྟོད་པ་གང་ཚེ་རྐང་གཉིས་མ།/audio/ཐུབ་པའི་བསྟོད་པ་གང་ཚེ་རྐང་གཉིས་མ།.m4a
     version: recitation
     accompaniment: false

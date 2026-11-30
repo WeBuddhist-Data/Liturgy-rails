@@ -1,7 +1,7 @@
 ---
-title: ཆོ་འཕྲུལ་གྱི་བསྟོད་པ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
-alt_titles:
-  - en: In Praise of the Miracles — recitation by Jamyang Lodoe
+title:
+  bo: ཆོ་འཕྲུལ་གྱི་བསྟོད་པ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
+  en: In Praise of the Miracles — recitation by Jamyang Lodoe
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -14,6 +14,9 @@ production_software: ZOOM H1essential (field recorder)
 source_description: Single recording of the recitation of In Praise of the Miracles by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-20 (from the BWF tags embedded in the file).
 recordings:
   - id: recitation
+    title:
+      bo: ཞལ་འདོན
+      en: Recitation
     file: 1-SOURCES/Audio/ཆོ་འཕྲུལ་གྱི་བསྟོད་པ།/audio/ཆོ་འཕྲུལ་གྱི་བསྟོད་པ།.m4a
     version: recitation
     accompaniment: false

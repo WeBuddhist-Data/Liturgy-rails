@@ -1,7 +1,7 @@
 ---
-title: ཐུབ་པའི་མཛད་པ་བཅུ་གཉིས་ལ་བསྟོད་པ་ཞེས་བྱ་བ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
-alt_titles:
-  - en: In Praise of the Twelve Deeds of the Buddha — recitation by Jamyang Lodoe
+title:
+  bo: ཐུབ་པའི་མཛད་པ་བཅུ་གཉིས་ལ་བསྟོད་པ་ཞེས་བྱ་བ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
+  en: In Praise of the Twelve Deeds of the Buddha — recitation by Jamyang Lodoe
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -14,6 +14,9 @@ production_software: ZOOM H1essential (field recorder)
 source_description: Single recording of the recitation of the Praise of the Twelve Deeds of the Buddha by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-22 (from the BWF tags embedded in the file).
 recordings:
   - id: recitation
+    title:
+      bo: ཞལ་འདོན
+      en: Recitation
     file: 1-SOURCES/Audio/ཐུབ་པའི་མཛད་པ་བཅུ་གཉིས་ལ་བསྟོད་པ་ཞེས་བྱ་བ།/audio/ཐུབ་པའི་མཛད་བཅུ་གཉིས་ལ་བསྟོད་པ་ཞེས་བྱ་བ།.m4a
     version: recitation
     accompaniment: false

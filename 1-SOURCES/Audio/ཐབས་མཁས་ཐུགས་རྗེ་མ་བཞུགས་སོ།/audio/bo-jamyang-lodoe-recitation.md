@@ -1,7 +1,7 @@
 ---
-title: ཐབས་མཁས་ཐུགས་རྗེ་མ་བཞུགས་སོ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
-alt_titles:
-  - en: "Praise of the Buddha — recitation by Jamyang Lodoe"
+title:
+  bo: ཐབས་མཁས་ཐུགས་རྗེ་མ་བཞུགས་སོ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
+  en: "Praise of the Buddha — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -14,6 +14,9 @@ production_software: ZOOM H1essential (field recorder)
 source_description: "Single recording of the recitation of Praise of the Buddha by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-22 (from the BWF tags embedded in the file)."
 recordings:
   - id: recitation
+    title:
+      bo: ཞལ་འདོན
+      en: Recitation
     file: 1-SOURCES/Audio/ཐབས་མཁས་ཐུགས་རྗེ་མ་བཞུགས་སོ།/audio/ཐབས་མཁས་ཐུགས་རྗེ་མ་བཞུགས་སོ།.m4a
     version: recitation
     accompaniment: false

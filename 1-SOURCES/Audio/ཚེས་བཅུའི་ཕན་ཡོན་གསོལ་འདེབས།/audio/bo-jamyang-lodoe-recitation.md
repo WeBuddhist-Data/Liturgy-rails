@@ -1,6 +1,7 @@
 ---
-title: "ཚེས་བཅུའི་ཕན་ཡོན་གསོལ་འདེབས། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "A Prayer Invoking the Benefits of the Festival of the Tenth Day — recitation by Jamyang Lodoe"
+title:
+  bo: "ཚེས་བཅུའི་ཕན་ཡོན་གསོལ་འདེབས། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "A Prayer Invoking the Benefits of the Festival of the Tenth Day — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of A Prayer Invoking the
 recording_date: 2024-01-29
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/ཚེས་བཅུའི་ཕན་ཡོན་གསོལ་འདེབས།/audio/ཚེས་བཅུའི་ཕན་ཡོན་གསོལ་འདེབས།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:06:17.41"
 duration_seconds: 377.416
