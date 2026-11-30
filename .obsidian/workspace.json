@@ -199,8 +199,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9c7ec04c4e7073cc",
+  "active": "cbf0e09142ce0e65",
   "lastOpenFiles": [
+    "4-SYSTEM/persons.json",
     "0-INBOX/Text 1/@སངས་རྒྱས་སྨན་བླའི་གཟུངས།.md",
     "0-INBOX/Text 1/སྒྲོལ་མ་སེང་ལྡེང་ནགས་སྒྲོལ་གྱི་བསྟོད་པ།.md",
     "0-INBOX/Text 1/@སངས་རྒྱས་ཆོས་ཚོགས་མ།.md",
@@ -230,7 +231,6 @@
     "1-SOURCES/Audio/དུས་མཁྱེན་གྱི་རྣམ་ཐར་བསྟོད་པ།/otr",
     "0-INBOX/Text 1/སྐལ་བཟང་སངས་རྒྱས་སྟོང་གི་བསྟོད་པ།.md",
     "0-INBOX/Text 1/སྐུ་གསུམ་ཞིང་ཁམས་སྦྱོང་བའི་གསོལ་འདེབས་སྨོན་ལམ།.md",
-    "0-INBOX/Text 1/སྐུ་ལྔའི་གསེར་སྐྱེམས།.md",
     "4-SYSTEM/reports/dev/segment-id-maps/ཨོ་རྒྱན་རིན་པོ་ཆེའི་ཞལ་ཆེམས་གསོལ་འདེབས་བཞུགས༔.json",
     "4-SYSTEM/reports/dev/segment-id-maps/ཨོ་རྒྱན་རིན་པོ་ཆེའི་ཞལ་ཆེམས་གསོལ་འདེབས་བཞུགས༔.detail.json",
     "4-SYSTEM/reports/dev/segment-id-maps/ཨོ་རྒྱན་རིན་པོ་ཆེའི་ཞལ་ཆེམས་གསོལ་འདེབས་བཞུགས༔-zh.json",
