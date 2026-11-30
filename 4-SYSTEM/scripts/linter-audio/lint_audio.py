@@ -186,8 +186,37 @@ def check_metadata(n: an.AudioNote, r: Report):
         r.error("license", f"license {n.license!r} is not one of {sorted(LICENSES)}")
 
 
-def contributions(n: an.AudioNote, r: Report):
-    """-> API contributions list. The API requires at least one (minItems 1)."""
+PERSONS_FILE = an.VAULT / "4-SYSTEM" / "persons.json"
+_PERSONS = None
+
+
+def person_id(op: str, env: str | None, r: Report, name: str):
+    """The note's [op:ID] (any environment's) -> the id of the same person on `env`, from
+    4-SYSTEM/persons.json. Without an environment, or for an id the file does not know,
+    the note's id is sent as written."""
+    global _PERSONS
+    if _PERSONS is None:
+        _PERSONS = (json.loads(PERSONS_FILE.read_text(encoding="utf-8")).get("persons", {})
+                    if PERSONS_FILE.is_file() else {})
+    if not env:
+        return op
+    for pname, p in _PERSONS.items():
+        ids = p.get("ids") or {}
+        if op in ids.values():
+            if ids.get(env):
+                return ids[env]
+            r.error("contributor-env", f"artist {name!r} ({pname}) has no id on {env} in "
+                    f"{PERSONS_FILE.relative_to(an.VAULT).as_posix()}: create the person there "
+                    "(POST /v2/persons) and add the id")
+            return None
+    r.note("contributor-unmapped", f"artist {name!r}: [op:{op}] is not in "
+           f"{PERSONS_FILE.relative_to(an.VAULT).as_posix()}, sent as written")
+    return op
+
+
+def contributions(n: an.AudioNote, r: Report, env: str | None = None):
+    """-> API contributions list. The API requires at least one (minItems 1). `env`: the
+    environment uploaded to, whose person ids are sent (see person_id)."""
     out = []
     if not n.contributors:
         r.error("contributor-missing", "no `artist`: the API requires at least one contributor")
@@ -208,7 +237,10 @@ def contributions(n: an.AudioNote, r: Report):
             continue
         item = {"type": "person", "role": role}
         if c.op:
-            item["id"] = c.op
+            pid = person_id(c.op, env, r, c.name or c.raw)
+            if pid is None:
+                continue
+            item["id"] = pid
         if c.bdrc:
             item["bdrc_id"] = c.bdrc
         out.append(item)
@@ -448,7 +480,7 @@ def lint(n: an.AudioNote, *, live_host=None, fetch=None, do_hash=False, require_
         if not p.startswith("Mapping"):
             r.error("parse", p)
     check_metadata(n, r)
-    contribs = contributions(n, r)
+    contribs = contributions(n, r, env=live_host)
     check_root(n, r)
     recs = check_recordings(n, r, do_hash=do_hash, require_file=require_file,
                             seen_files=seen_files if seen_files is not None else {})

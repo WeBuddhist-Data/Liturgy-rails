@@ -85,6 +85,12 @@ so an audio cannot be uploaded without a person.
 | `Name` (no id) | **E** — create the person (`POST /v2/persons`) and tag the line |
 | `… [role:singer]` | role; else `performance_type` decides (`recitation` → `narrator`) |
 
+A person has a different id on dev, testing and prod. `[op:ID]` may be any
+environment's id: `4-SYSTEM/persons.json` lists each person's id per environment,
+and the id of the environment being uploaded to is sent. A person listed there
+with no id on that environment → **E** (create them there and add the id); an id
+the file does not list is sent as written (noted).
+
 Role must be `narrator`, `singer` or `musician` (E).
 
 ### Root text
