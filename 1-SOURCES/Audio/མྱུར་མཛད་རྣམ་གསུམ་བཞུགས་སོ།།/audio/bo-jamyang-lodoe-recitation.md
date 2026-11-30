@@ -1,6 +1,7 @@
 ---
-title: "མྱུར་མཛད་རྣམ་གསུམ་བཞུགས་སོ། ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "The Three Praises to the Swift-Acting Protector — recitation by Jamyang Lodoe"
+title:
+  bo: "མྱུར་མཛད་རྣམ་གསུམ་བཞུགས་སོ། ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "The Three Praises to the Swift-Acting Protector — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of The Three Praises to 
 recording_date: 2024-01-28
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/མྱུར་མཛད་རྣམ་གསུམ་བཞུགས་སོ།།/audio/མྱུར་མཛད་རྣམ་གསུམ་བཞུགས་སོ།།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:02:58.44"
 duration_seconds: 178.447

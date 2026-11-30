@@ -1,6 +1,7 @@
 ---
-title: "བསྔོ་བ་དང་སྨོན་ལམ་བསྡུས་པ་བཞུགས་སོ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "A Concise Dedication and Aspiration — recitation by Jamyang Lodoe"
+title:
+  bo: "བསྔོ་བ་དང་སྨོན་ལམ་བསྡུས་པ་བཞུགས་སོ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "A Concise Dedication and Aspiration — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of A Concise Dedication 
 recording_date: 2024-01-27
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/བསྔོ་བ་དང་སྨོན་ལམ་བསྡུས་པ་བཞུགས་སོ།/audio/བསྔོ་བ་དང་སྨོན་ལམ་བསྡུས་པ་བཞུགས་སོ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:04:06.26"
 duration_seconds: 246.26

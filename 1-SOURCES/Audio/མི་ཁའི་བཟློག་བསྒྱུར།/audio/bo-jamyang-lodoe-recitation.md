@@ -1,6 +1,7 @@
 ---
-title: "མི་ཁའི་བཟློག་བསྒྱུར། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "Averting and Reversing Gossip — recitation by Jamyang Lodoe"
+title:
+  bo: "མི་ཁའི་བཟློག་བསྒྱུར། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "Averting and Reversing Gossip — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of Averting and Reversin
 recording_date: 2024-01-28
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/མི་ཁའི་བཟློག་བསྒྱུར།/audio/མི་ཁའི་བཟློག་བསྒྱུར།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:17:07.86"
 duration_seconds: 1027.865

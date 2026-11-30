@@ -12,7 +12,20 @@ Two note layouts exist and both are read:
   recordings   a `recordings:` list, one entry per recording
                (file, version, duration_seconds, file_size_bytes, sha256, format)
 
-The English title is `title_en`, else the `en` entry of `alt_titles`.
+Titles are maps keyed by language code, the shape the API stores:
+
+  title:                      the audio (the performance)
+    bo: …
+    en: …
+  recordings:
+    - id: recitation
+      title: {bo: …, en: …}   one recording (a version of the performance)
+  recording_title: {…}        the recording's title in the flat layout
+
+Older notes are still read: a plain `title:` string (keyed by `lang_tag`) with the
+English in `title_en` or in the `en` entry of `alt_titles`; `title_legacy` names
+the fields used, so the linter can ask for the map. A recording without a title
+gets one from its id (`recitation-with-music` -> "Recitation with music").
 
 Audio files are not kept in the repository (too large); they are downloaded
 separately (e.g. from a GitHub release) into a folder of their own. That
@@ -90,6 +103,7 @@ class Recording:
     size_bytes: object = None
     sha256: str | None = None
     format_label: str | None = None
+    title: dict = field(default_factory=dict)        # {lang: title} as written; {} = none
     file: Path | None = None         # the file found on disk
     found_by: str | None = None      # "next to note" | "Audio/ folder" | "size"
     candidates: list = field(default_factory=list)   # several files and no way to choose
@@ -113,7 +127,7 @@ class AudioNote:
     fm: dict
     body: str
     layout: str                      # "flat" | "recordings"
-    title: dict
+    title: dict                      # {lang: title}; "?" = a plain title with no lang_tag
     language: str | None
     license: str | None
     date: object
@@ -131,6 +145,7 @@ class AudioNote:
     mapping_columns: list = field(default_factory=list)
     dev_ids: dict = field(default_factory=dict)
     problems: list = field(default_factory=list)     # things that could not be read at all
+    title_legacy: list = field(default_factory=list)  # older title fields read (title_en, alt_titles, …)
 
     @property
     def text_folder(self) -> Path:
@@ -310,12 +325,43 @@ def sha256_of(path: Path) -> str:
 
 # ------------------------------------------------------------------ parse
 
-def _english_title(fm):
+def localized(value, lang, where, problems) -> dict:
+    """A title as written -> {lang: text}. A map {bo: …, en: …} (the form to write), a list of
+    one-key maps (- bo: …), or a plain string, keyed by `lang` ("?" when there is none)."""
+    if value in (None, ""):
+        return {}
+    if isinstance(value, dict):
+        pairs = list(value.items())
+    elif isinstance(value, list):
+        pairs = []
+        for item in value:
+            if isinstance(item, dict):
+                pairs += list(item.items())
+            else:
+                problems.append(f"{where}: list entry {item!r} is not `lang: title`")
+    else:
+        pairs = [(lang or "?", value)]
+    out = {}
+    for k, v in pairs:
+        k, v = str(k).strip(), str(v if v is not None else "").strip()
+        if not v:
+            continue
+        if k in out and out[k] != v:
+            problems.append(f"{where}: two titles for {k!r}")
+            continue
+        out[k] = v
+    return out
+
+
+def _legacy_english(fm, note):
+    """The English title of an older note: `title_en`, else the `en` entry of `alt_titles`."""
     if fm.get("title_en"):
+        note.title_legacy.append("title_en")
         return str(fm["title_en"])
     alts = fm.get("alt_titles") or []
     for a in alts if isinstance(alts, list) else [alts]:
         if isinstance(a, dict) and a.get("en"):
+            note.title_legacy.append("alt_titles")
             return str(a["en"])
     return None
 
@@ -337,17 +383,11 @@ def parse_note(path, text: str | None = None) -> AudioNote:
     body_offset = text[:len(text) - len(body)].count("\n")
 
     lang = str(fm.get("lang_tag") or "").strip() or None
-    title = {}
-    if fm.get("title"):
-        title[lang or "?"] = str(fm["title"]).strip()
-    if _english_title(fm):
-        title["en"] = _english_title(fm).strip()
-
     link = WIKILINK_RE.search(str(fm.get("root_text") or ""))
     note = AudioNote(
         path=path, fm=fm, body=body,
         layout="recordings" if isinstance(fm.get("recordings"), list) else "flat",
-        title=title, language=lang,
+        title={}, language=lang,
         license=(str(fm["license"]).strip() if fm.get("license") not in (None, "") else None),
         date=fm.get("date"),
         performance_type=(str(fm.get("performance_type") or "").strip() or None),
@@ -356,6 +396,14 @@ def parse_note(path, text: str | None = None) -> AudioNote:
         root_title=(str(fm.get("root_text_title") or "").strip() or None),
         dev_ids={k: fm[k] for k in ("dev_audio_id", "dev_recording_id", "dev_uploaded") if fm.get(k)},
     )
+
+    note.title = localized(fm.get("title"), lang, "title", note.problems)
+    if fm.get("title") not in (None, "") and not isinstance(fm.get("title"), dict):
+        note.title_legacy.append("title" if isinstance(fm.get("title"), list) else "plain title")
+    if "en" not in note.title and (fm.get("title_en") or fm.get("alt_titles")):
+        en = _legacy_english(fm, note)
+        if en:
+            note.title["en"] = en.strip()
 
     _resolve_root(note)
     if note.root_note:
@@ -376,12 +424,14 @@ def parse_note(path, text: str | None = None) -> AudioNote:
                 key=str(r.get("id") or r.get("version") or f"recording-{i + 1}"),
                 declared=r.get("file"), duration_seconds=r.get("duration_seconds"),
                 size_bytes=r.get("file_size_bytes"), sha256=r.get("sha256"),
-                format_label=r.get("format")))
+                format_label=r.get("format"),
+                title=localized(r.get("title"), lang, f"recordings[{i}].title", note.problems)))
     elif any(k in fm for k in ("audio_file", "duration_seconds", "sha256", "file_size_bytes")):
         note.recordings.append(Recording(
             key="recitation", declared=fm.get("audio_file"),
             duration_seconds=fm.get("duration_seconds"), size_bytes=fm.get("file_size_bytes"),
-            sha256=fm.get("sha256"), format_label=fm.get("format")))
+            sha256=fm.get("sha256"), format_label=fm.get("format"),
+            title=localized(fm.get("recording_title"), lang, "recording_title", note.problems)))
     for rec in note.recordings:
         locate_file(note, rec)
 

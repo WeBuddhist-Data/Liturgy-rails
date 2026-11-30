@@ -1,7 +1,7 @@
 ---
-title: ཆགས་མེད་བདེ་སྨོན། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
-alt_titles:
-  - en: Aspiration to be Reborn in the Pure Realm of Sukhāvatī — recitation by Jamyang Lodoe
+title:
+  bo: ཆགས་མེད་བདེ་སྨོན། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
+  en: Aspiration to be Reborn in the Pure Realm of Sukhāvatī — recitation by Jamyang Lodoe
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -14,6 +14,9 @@ production_software: ZOOM H1essential (field recorder)
 source_description: Single recording of the recitation of the Aspiration to be Reborn in the Pure Realm of Sukhāvatī (Chags med bde smon) by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-20 (from the BWF tags embedded in the file).
 recordings:
   - id: recitation
+    title:
+      bo: ཞལ་འདོན
+      en: Recitation
     file: 1-SOURCES/Audio/ཆགས་མེད་བདེ་སྨོན།/audio/ཆགས་མེད་བདེ་སྨོན།.m4a
     version: recitation
     accompaniment: false

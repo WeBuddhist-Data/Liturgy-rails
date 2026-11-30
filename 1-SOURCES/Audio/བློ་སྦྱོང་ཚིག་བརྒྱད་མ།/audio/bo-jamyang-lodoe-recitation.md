@@ -1,6 +1,7 @@
 ---
-title: "བློ་སྦྱོང་ཚིག་བརྒྱད་མ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "Eight Verses of Training the Mind — recitation by Jamyang Lodoe"
+title:
+  bo: "བློ་སྦྱོང་ཚིག་བརྒྱད་མ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "Eight Verses of Training the Mind — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of Eight Verses of Train
 recording_date: 2024-01-27
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/བློ་སྦྱོང་ཚིག་བརྒྱད་མ།/audio/བློ་སྦྱོང་ཚིག་བརྒྱད་མ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:02:28.94"
 duration_seconds: 148.945

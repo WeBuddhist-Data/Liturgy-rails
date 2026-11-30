@@ -1,6 +1,7 @@
 ---
-title: "མཁས་གྲུབ་རྗེའི་བསྟོད་པ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "Praise to Khedrup Je: The Unrivalled Lion's Roar — recitation by Jamyang Lodoe"
+title:
+  bo: "མཁས་གྲུབ་རྗེའི་བསྟོད་པ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "Praise to Khedrup Je: The Unrivalled Lion's Roar — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of Praise to Khedrup Je:
 recording_date: 2024-01-28
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/མཁས་གྲུབ་རྗེའི་བསྟོད་པ།/audio/མཁས་གྲུབ་རྗེའི་བསྟོད་པ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:02:02.38"
 duration_seconds: 122.383

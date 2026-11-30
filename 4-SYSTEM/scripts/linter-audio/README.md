@@ -66,8 +66,8 @@ file checks; a missing file is a warning (an error with `--require-file`).
 | Field | Rule |
 |-------|------|
 | `file_type` | must be `audio` (E) |
-| `title` | keyed by `lang_tag`; missing → W, the audio has no title. Key not a known language code → E |
-| `title_en` / `alt_titles: [{en: …}]` | English title; missing → W |
+| `title` | the audio's title (the performance), a map keyed by language: `title:` then `bo: …` / `en: …` under it, the shape the API stores. No entry for the audio's own language (`lang_tag`) → E; key not a known language code → E; no `en` → W; missing → W, the audio has no title |
+| `title` (older forms) | still read, → W `title-form`: a plain string (keyed by `lang_tag`) with the English in `title_en` or `alt_titles: [{en: …}]`. The audio API has no alt titles: every language goes into `title` |
 | `lang_tag` | known language code (E); missing → W (the API uses the text's language) |
 | `license` | **required** (E): the API stores `public` when none is sent, which nobody stated. Use `unknown` if it is not known. Must be one of `cc0 public cc-by cc-by-sa cc-by-nd cc-by-nc cc-by-nc-sa cc-by-nc-nd copyrighted unknown` |
 
@@ -85,6 +85,12 @@ so an audio cannot be uploaded without a person.
 | `Name` (no id) | **E** — create the person (`POST /v2/persons`) and tag the line |
 | `… [role:singer]` | role; else `performance_type` decides (`recitation` → `narrator`) |
 
+A person has a different id on dev, testing and prod. `[op:ID]` may be any
+environment's id: `4-SYSTEM/persons.json` lists each person's id per environment,
+and the id of the environment being uploaded to is sent. A person listed there
+with no id on that environment → **E** (create them there and add the id); an id
+the file does not list is sent as written (noted).
+
 Role must be `narrator`, `singer` or `musician` (E).
 
 ### Root text
@@ -101,6 +107,11 @@ Two note layouts are read: top-level fields (`audio_file`,
 `recordings:` list with the same fields per entry (`file` for the path).
 
 - at least one recording (E); ids unique (E)
+- recording title: a version of the same performance (with or without music, with
+  instruments, …), a map keyed by language like the audio's: `title:` in a
+  `recordings:` entry, `recording_title:` in the top-level layout. A recording has
+  no language of its own; no entry for the audio's language → W. Without a title
+  one is made from the id (`recitation-with-music` → `{"en": "Recitation with music"}`)
 - `duration_seconds` a positive number (E); missing → W (the server does not
   compute it)
 - `file_size_bytes` a positive integer (E); `sha256` 64 hex digits (E),

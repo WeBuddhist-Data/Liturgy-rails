@@ -1,6 +1,7 @@
 ---
-title: "རྒྱལ་བ་ཚེ་དཔག་མེད་ཀྱི་མཚན་སྔགས། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "The Name Mantra of Buddha Amitāyus — recitation by Jamyang Lodoe"
+title:
+  bo: "རྒྱལ་བ་ཚེ་དཔག་མེད་ཀྱི་མཚན་སྔགས། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "The Name Mantra of Buddha Amitāyus — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of The Name Mantra of Bu
 recording_date: 2024-02-04
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/རྒྱལ་བ་ཚེ་དཔག་མེད་ཀྱི་མཚན་སྔགས།/audio/རྒྱལ་བ་ཚེ་དཔག་མེད་ཀྱི་མཚན་སྔགས།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:01:12.13"
 duration_seconds: 72.135

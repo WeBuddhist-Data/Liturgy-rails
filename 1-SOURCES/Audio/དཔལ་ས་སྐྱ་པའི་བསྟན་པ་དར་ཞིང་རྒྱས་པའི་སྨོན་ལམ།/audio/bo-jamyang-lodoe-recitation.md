@@ -1,7 +1,7 @@
 ---
-title: དཔལ་ས་སྐྱ་པའི་བསྟན་པ་དར་ཞིང་རྒྱས་པའི་སྨོན་ལམ་འཇམ་དབྱངས་བླ་མ་དགྱེས་པའི་ཞལ་ལུང་ཞེས་བྱ་བ་བཞུགས་སོ། ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
-alt_titles:
-  - en: Prayer for the Flourishing of the Sakya Teachings — recitation by Jamyang Lodoe
+title:
+  bo: དཔལ་ས་སྐྱ་པའི་བསྟན་པ་དར་ཞིང་རྒྱས་པའི་སྨོན་ལམ་འཇམ་དབྱངས་བླ་མ་དགྱེས་པའི་ཞལ་ལུང་ཞེས་བྱ་བ་བཞུགས་སོ། ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
+  en: Prayer for the Flourishing of the Sakya Teachings — recitation by Jamyang Lodoe
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -14,6 +14,9 @@ production_software: ZOOM H1essential (field recorder)
 source_description: Single recording of the recitation of the Prayer for the Flourishing of the Sakya Teachings by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-18 (from the BWF tags embedded in the file).
 recordings:
   - id: recitation
+    title:
+      bo: ཞལ་འདོན
+      en: Recitation
     file: 1-SOURCES/Audio/དཔལ་ས་སྐྱ་པའི་བསྟན་པ་དར་ཞིང་རྒྱས་པའི་སྨོན་ལམ།/audio/དཔལ་ས་སྐྱ་པའི་བསྟན་པ་དར་ཞིང་རྒྱས་པའི་སྨོན་ལམ།.m4a
     version: recitation
     accompaniment: false

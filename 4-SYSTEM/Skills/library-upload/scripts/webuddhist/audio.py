@@ -11,6 +11,8 @@ environment actually holds. That comparison gives each note its state(s):
   cues-changed       the cues on the recording differ from the note  -> push --only cues
   cues-extra         cues on the recording, none in the note         -> delete --only cues
   file-changed       the local file is not the one uploaded         -> replace
+                     (not when both are .m4a with the same audio data and differ only in
+                     header boxes such as timestamps; needs the uploaded copy on this computer)
   audio-details      title / language / license / narrator differ   -> update --only audio
   recording-details  recording title or duration differ             -> update --only recording
   recording-edition  recording follows another edition than the root text's -> update --only recording
@@ -111,6 +113,53 @@ class State:
 
 # ------------------------------------------------------------------ assess
 
+def _media_sha256(path) -> str | None:
+    """sha256 of the audio data of an .m4a/.mp4 (its top-level `mdat` boxes), None for other files.
+    Two copies of one take can differ only in header boxes (creation/modification times)."""
+    import hashlib
+    import struct
+    p = Path(path)
+    if p.suffix.lower() not in (".m4a", ".mp4") or not p.is_file():
+        return None
+    h, found = hashlib.sha256(), False
+    with open(p, "rb") as fh:
+        size_all = p.stat().st_size
+        pos = 0
+        while pos + 8 <= size_all:
+            fh.seek(pos)
+            size, typ = struct.unpack(">I4s", fh.read(8))
+            hdr = 8
+            if size == 1:
+                size, hdr = struct.unpack(">Q", fh.read(8))[0], 16
+            elif size == 0:
+                size = size_all - pos
+            if size < hdr:
+                return None
+            if typ == b"mdat":
+                found = True
+                left = size - hdr
+                while left:
+                    chunk = fh.read(min(left, 1 << 20))
+                    if not chunk:
+                        return None
+                    h.update(chunk)
+                    left -= len(chunk)
+            pos += size
+    return h.hexdigest() if found else None
+
+
+def _same_audio(local, uploaded) -> bool:
+    """True when the uploaded file (the ledger's `file`, if it is still on this computer) carries
+    exactly the same audio data as the local one: the file was not changed, only re-saved."""
+    if not local or not uploaded:
+        return False
+    up = Path(uploaded)
+    if not up.is_absolute():
+        up = VAULT / up
+    a, b = _media_sha256(local), _media_sha256(up)
+    return a is not None and a == b
+
+
 def _cue_tuples(cues) -> list:
     return sorted((c["start_ms"], c["end_ms"], c["span"]["start"], c["span"]["end"]) for c in cues or [])
 
@@ -174,7 +223,8 @@ def assess(n, ctx: Ctx) -> State:
         f["gone"] = f"recording {entry['recording_id']} is in the ledger but not on {ctx.env.name}"
         return st
     rec = st.rec
-    if rec and rec.get("sha256") and entry.get("sha256") and rec["sha256"] != entry["sha256"]:
+    if (rec and rec.get("sha256") and entry.get("sha256") and rec["sha256"] != entry["sha256"]
+            and not _same_audio(rec.get("file"), entry.get("file"))):
         f["file-changed"] = f"{Path(rec['file']).name} is not the file uploaded ({entry['sha256'][:10]}…)"
     if rec:
         rdiff = _rec_diff(live_r, rec["metadata"])

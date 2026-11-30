@@ -1,7 +1,7 @@
 ---
-title: གསོལ་འདེབས་བར་ཆད་ལམ་སེལ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
-alt_titles:
-  - en: The Prayer Which Removes All Obstacles from the Path — recitation by Jamyang Lodoe
+title:
+  bo: གསོལ་འདེབས་བར་ཆད་ལམ་སེལ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
+  en: The Prayer Which Removes All Obstacles from the Path — recitation by Jamyang Lodoe
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -14,6 +14,9 @@ production_software: ZOOM H1essential (field recorder)
 source_description: Single recording of the recitation of the Prayer Which Removes All Obstacles from the Path by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-14 (from the BWF tags embedded in the file).
 recordings:
   - id: recitation
+    title:
+      bo: ཞལ་འདོན
+      en: Recitation
     file: 1-SOURCES/Audio/གསོལ་འདེབས་བར་ཆད་ལམ་སེལ།/audio/གསོལ་འདེབས་བར་ཆད་ལམ་སེལ།.m4a
     version: recitation
     accompaniment: false

@@ -1,7 +1,7 @@
 ---
-title: བྱང་ཆུབ་སེམས་དཔའི་ལྟུང་བ་བཤགས་པ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
-alt_titles:
-  - en: The Bodhisattva's Confession of Downfalls — recitation by Jamyang Lodoe
+title:
+  bo: བྱང་ཆུབ་སེམས་དཔའི་ལྟུང་བ་བཤགས་པ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
+  en: The Bodhisattva's Confession of Downfalls — recitation by Jamyang Lodoe
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -14,6 +14,9 @@ production_software: ZOOM H1essential (field recorder)
 source_description: Single recording of the recitation of the Bodhisattva's Confession of Downfalls by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-18 (from the BWF tags embedded in the file).
 recordings:
   - id: recitation
+    title:
+      bo: ཞལ་འདོན
+      en: Recitation
     file: 1-SOURCES/Audio/བྱང་ཆུབ་སེམས་དཔའི་ལྟུང་བ་བཤགས་པ།/audio/བྱང་ཆུབ་སེམས་དཔའི་ལྟུང་བ་བཤགས་པ།.m4a
     version: recitation
     accompaniment: false

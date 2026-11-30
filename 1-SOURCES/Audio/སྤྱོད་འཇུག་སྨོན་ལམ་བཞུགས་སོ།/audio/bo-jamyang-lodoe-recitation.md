@@ -1,6 +1,7 @@
 ---
-title: "སྤྱོད་འཇུག་སྨོན་ལམ་བཞུགས་སོ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "Aspiration Prayer from the Bodhicharyāvatāra — recitation by Jamyang Lodoe"
+title:
+  bo: "སྤྱོད་འཇུག་སྨོན་ལམ་བཞུགས་སོ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "Aspiration Prayer from the Bodhicharyāvatāra — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of Aspiration Prayer fro
 recording_date: 2024-02-08
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/སྤྱོད་འཇུག་སྨོན་ལམ་བཞུགས་སོ།/audio/སྤྱོད་འཇུག་སྨོན་ལམ་བཞུགས་སོ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:18:06.55"
 duration_seconds: 1086.551

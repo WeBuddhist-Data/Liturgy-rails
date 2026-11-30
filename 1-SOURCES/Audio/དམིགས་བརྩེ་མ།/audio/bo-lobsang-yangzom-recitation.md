@@ -1,6 +1,7 @@
 ---
-title: "དམིགས་བརྩེ་མ། — སྐྱོར་མཁན་བློ་བཟང་གཡང་འཛོམས།"
-title_en: "Migtsema: A Prayer to Jé Tsongkhapa — recitation by Lobsang Yangzom"
+title:
+  bo: "དམིགས་བརྩེ་མ། — སྐྱོར་མཁན་བློ་བཟང་གཡང་འཛོམས།"
+  en: "Migtsema: A Prayer to Jé Tsongkhapa — recitation by Lobsang Yangzom"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -11,6 +12,9 @@ root_text: "[[1-SOURCES/Text/དམིགས་བརྩེ་མ།]]"
 root_text_title: "དམིགས་བརྩེ་མ།"
 source_description: "Single recording of the recitation of Migtsema: A Prayer to Jé Tsongkhapa by Lobsang Yangzom."
 audio_file: "1-SOURCES/Audio/དམིགས་བརྩེ་མ།/audio/དམིགས་རྩེ་མ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:00:12.20"
 duration_seconds: 12.203

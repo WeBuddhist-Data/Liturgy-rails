@@ -1,6 +1,7 @@
 ---
-title: "བྱམས་པའི་སྐུ་གཟུགས་མ་བཞུགས་སོ།། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "Aspiration for the Building of a Maitreya Statue — recitation by Jamyang Lodoe"
+title:
+  bo: "བྱམས་པའི་སྐུ་གཟུགས་མ་བཞུགས་སོ།། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "Aspiration for the Building of a Maitreya Statue — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of Aspiration for the Bu
 recording_date: 2024-01-26
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/བྱམས་པའི་སྐུ་གཟུགས་མ་བཞུགས་སོ།།/audio/བྱམས་པའི་སྐུ་གཟུགས་མ་བཞུགས་སོ།།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:02:36.20"
 duration_seconds: 156.208

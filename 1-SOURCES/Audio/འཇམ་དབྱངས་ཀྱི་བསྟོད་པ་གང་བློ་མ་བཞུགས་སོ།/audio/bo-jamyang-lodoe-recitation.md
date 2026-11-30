@@ -1,6 +1,7 @@
 ---
-title: "འཇམ་དབྱངས་ཀྱི་བསྟོད་པ་གང་བློ་མ་བཞུགས་སོ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "The Praise to Mañjuśrī—Glorious Wisdom's Excellent Qualities — recitation by Jamyang Lodoe"
+title:
+  bo: "འཇམ་དབྱངས་ཀྱི་བསྟོད་པ་གང་བློ་མ་བཞུགས་སོ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "The Praise to Mañjuśrī—Glorious Wisdom's Excellent Qualities — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of The Praise to Mañju�
 recording_date: 2024-02-01
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/འཇམ་དབྱངས་ཀྱི་བསྟོད་པ་གང་བློ་མ་བཞུགས་སོ།/audio/འཇམ་དབྱངས་ཀྱི་བསྟོད་པ་གང་བློ་མ་བཞུགས་སོ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:01:56.37"
 duration_seconds: 116.372

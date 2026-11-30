@@ -1,0 +1,13 @@
+{
+  "about": "Person ids per environment. dev, testing and prod are separate databases, so one person has a different id on each. An audio note's artist carries one id ([op:ID], any environment's); linter-audio sends the id of the environment it uploads to, looked up here. Add a person when they are created on an environment (POST /v2/persons).",
+  "persons": {
+    "Jamyang Lodoe": {
+      "name": {"en": "Jamyang Lodoe", "bo": "འཇམ་དབྱངས་བློ་གྲོས།"},
+      "ids": {"dev": "hAkLWrosImbbLyP0uhSji", "testing": "ttTU5oD1uwtnGAjZ09IqN", "prod": "Zg3FNlArPNopET8oezQQy"}
+    },
+    "Lobsang Yangzom": {
+      "name": {"en": "Lobsang Yangzom", "bo": "བློ་བཟང་གཡང་འཛོམས།"},
+      "ids": {"dev": "DfQtdknzFzsIUsugUMaPT", "testing": "CwoM8wdlQcinlwNg7Cx1b", "prod": "6uPGQyZfT2k9d5PKR8Z7E"}
+    }
+  }
+}

@@ -1,6 +1,7 @@
 ---
-title: "དབྱངས་ཅན་མའི་བསྟོད་པ་བཞུགས་སོ། — སྐྱོར་མཁན་བློ་བཟང་གཡང་འཛོམས།"
-title_en: "Praise of Sarasvatī — recitation by Lobsang Yangzom"
+title:
+  bo: "དབྱངས་ཅན་མའི་བསྟོད་པ་བཞུགས་སོ། — སྐྱོར་མཁན་བློ་བཟང་གཡང་འཛོམས།"
+  en: "Praise of Sarasvatī — recitation by Lobsang Yangzom"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -11,6 +12,9 @@ root_text: "[[1-SOURCES/Text/དབྱངས་ཅན་མའི་བསྟོ
 root_text_title: "དབྱངས་ཅན་མའི་བསྟོད་པ་བཞུགས་སོ།"
 source_description: "Single recording of the recitation of Praise of Sarasvatī by Lobsang Yangzom."
 audio_file: "1-SOURCES/Audio/དབྱངས་ཅན་མའི་བསྟོད་པ་བཞུགས་སོ།/audio/དབྱངས་ཅན་མའི་བསྟོད་པ་བཞུགས་སོ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:00:33.34"
 duration_seconds: 33.344

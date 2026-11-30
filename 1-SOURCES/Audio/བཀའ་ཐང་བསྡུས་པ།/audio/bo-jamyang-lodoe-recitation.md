@@ -1,6 +1,7 @@
 ---
-title: "བཀའ་ཐང་བསྡུས་པ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "The Abridged Chronicle — recitation by Jamyang Lodoe"
+title:
+  bo: "བཀའ་ཐང་བསྡུས་པ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "The Abridged Chronicle — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of The Abridged Chronicl
 recording_date: 2024-01-25
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/བཀའ་ཐང་བསྡུས་པ།/audio/བཀའ་ཐང་བསྡུས་པ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:22:27.22"
 duration_seconds: 1347.225

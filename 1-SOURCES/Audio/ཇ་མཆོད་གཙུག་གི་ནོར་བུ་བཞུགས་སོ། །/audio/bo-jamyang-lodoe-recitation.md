@@ -1,7 +1,7 @@
 ---
-title: ཇ་མཆོད་གཙུག་གི་ནོར་བུ་བཞུགས་སོ། ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
-alt_titles:
-  - en: "The Tea Offering: The Crown Jewel — recitation by Jamyang Lodoe"
+title:
+  bo: ཇ་མཆོད་གཙུག་གི་ནོར་བུ་བཞུགས་སོ། ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
+  en: "The Tea Offering: The Crown Jewel — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -14,6 +14,9 @@ production_software: ZOOM H1essential (field recorder)
 source_description: "Single recording of the recitation of The Tea Offering: The Crown Jewel by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-21 (from the BWF tags embedded in the file)."
 recordings:
   - id: recitation
+    title:
+      bo: ཞལ་འདོན
+      en: Recitation
     file: 1-SOURCES/Audio/ཇ་མཆོད་གཙུག་གི་ནོར་བུ་བཞུགས་སོ། །/audio/ཇ་མཆོད་གཙུག་གི་ནོར་བུ་བཞུགས་སོ། །.m4a
     version: recitation
     accompaniment: false

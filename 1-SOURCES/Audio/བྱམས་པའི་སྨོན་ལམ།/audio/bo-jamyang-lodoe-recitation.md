@@ -1,6 +1,7 @@
 ---
-title: "བྱམས་པའི་སྨོན་ལམ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "The Noble Maitreya's King of Aspirations — recitation by Jamyang Lodoe"
+title:
+  bo: "བྱམས་པའི་སྨོན་ལམ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "The Noble Maitreya's King of Aspirations — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of The Noble Maitreya's 
 recording_date: 2024-01-28
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/བྱམས་པའི་སྨོན་ལམ།/audio/བྱམས་པའི་སྨོན་ལམ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:06:58.82"
 duration_seconds: 418.827
