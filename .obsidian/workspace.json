@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "52649a70d160fd59",
+        "id": "6caa98ca9d95c1a8",
         "type": "tabs",
         "children": [
           {
-            "id": "2857a2a0e78243b8",
+            "id": "4f6cd07f9a8893bc",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -192,8 +192,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "74bd95f2146a1a4c",
+  "active": "3ec047b4d4b36409",
   "lastOpenFiles": [
+    "4-SYSTEM/Skills/convert-audio/SKILL.md",
     "4-SYSTEM/scripts/parser-root-text/durchen.py",
     "4-SYSTEM/scripts/parser-root-text/UPSTREAM.md",
     "4-SYSTEM/reports/prod/segment-id-remap-translations-2026-11-25.json",
@@ -229,7 +230,6 @@
     "0-INBOX/Text 1/ལྷ་མོའི་གཏོར་འབུལ།.md",
     "0-INBOX/Audio 1",
     "0-INBOX/New folder",
-    "1-SOURCES/Audio/དཔལ་ས་སྐྱ་པའི་བསྟན་པ་དར་ཞིང་རྒྱས་པའི་སྨོན་ལམ།/audio/དཔལ་ས་སྐྱ་པའི་བསྟན་པ་དར་ཞིང་རྒྱས་པའི་སྨོན་ལམ།.m4a",
     "0-INBOX/Untitled.canvas"
   ]
 }
