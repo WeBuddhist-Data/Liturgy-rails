@@ -1,7 +1,7 @@
 ---
-title: ཐུབ་པའི་བསྟོད་པ་གང་ཚེ་རྐང་གཉིས་མ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
-alt_titles:
-  - en: Short Praise of the Buddha's Deeds — recitation by Jamyang Lodoe
+title:
+  bo: ཐུབ་པའི་བསྟོད་པ་གང་ཚེ་རྐང་གཉིས་མ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
+  en: Short Praise of the Buddha's Deeds — recitation by Jamyang Lodoe
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -14,6 +14,9 @@ production_software: ZOOM H1essential (field recorder)
 source_description: Single recording of the recitation of the Short Praise of the Buddha's Deeds by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-22 (from the BWF tags embedded in the file).
 recordings:
   - id: recitation
+    title:
+      bo: ཞལ་འདོན
+      en: Recitation
     file: 1-SOURCES/Audio/ཐུབ་པའི་བསྟོད་པ་གང་ཚེ་རྐང་གཉིས་མ།/audio/ཐུབ་པའི་བསྟོད་པ་གང་ཚེ་རྐང་གཉིས་མ།.m4a
     version: recitation
     accompaniment: false
@@ -50,16 +53,16 @@ One recording of the root text [[1-SOURCES/Text/ཐུབ་པའི་བས�
 
 ## Mapping
 
-Total duration 2:09.34. Start/End to be filled from the audio (mm:ss.s).
+Total duration 2:09.34. Start/End (m:ss.sss) come from `otr/ཐུབ་པའི་བསྟོད་པ་གང་ཚེ་རྐང་གཉིས་མ།.otr`: each Start is a timestamp there, each End is the next block's Start (the last ends with the recording). Section is the root text's block id.
 
 | #   | Section | Text (first line) | Start | End |
 | --- | ------- | ----------------- | ----- | --- |
-| 0 | མགོ་བརྩམས། (title / opening) | ༄༅། །ཐུབ་པའི་བསྟོད་པ་གང་ཚེ་རྐང་གཉིས་མ། |  |  |
-| 1 | བསྟོད་པ། (stanza 1) | གང་ཚེ་རྐང་གཉིས་གཙོ་བོ་ཁྱོད་བལྟམས་ཚེ། ། |  |  |
-| 2 | (stanza 2) | དང་པོ་དགའ་ལྡན་ལྷ་ཡི་ཡུལ་ནས་བྱོན། ། |  |  |
-| 3 | (stanza 3) | གཞལ་ཡས་ཁང་དུ་མ་མ་བརྒྱད་བཞིས་མཆོད། ། |  |  |
-| 4 | (stanza 4) | གྲོང་ཁྱེར་སྒོ་བཞིར་སྐྱོ་བའི་ཚུལ་བསྟན་ནས། ། |  |  |
-| 5 | (stanza 5) | རྒྱལ་པོའི་ཁབ་ཏུ་གླང་ཆེན་སྨྱོན་པ་བཏུལ། ། |  |  |
-| 6 | (stanza 6) | ཝཱ་ར་ཎཱ་སིར་ཆོས་ཀྱི་འཁོར་ལོ་བསྐོར། ། |  |  |
-| 7 | བསྔོ་བ། (dedication) | འདི་ལྟར་བསྟན་པའི་བདག་པོ་བཅོམ་ལྡན་འདས། ། |  |  |
-| 8 | མཛད་བྱང། (colophon) | ཅེས་པ་འདི་སློབ་དཔོན་དཔའ་བོས་མཛད་པའོ། ། |  |  |
+| 0 | ^0 | ༄༅། །ཐུབ་པའི་བསྟོད་པ་གང་ཚེ་རྐང་གཉིས་མ། |  |  |
+| 1 | ^0-1 | གང་ཚེ་རྐང་གཉིས་གཙོ་བོ་ཁྱོད་བལྟམས་ཚེ། ། | 0:06.246 | 0:22.294 |
+| 2 | ^0-2 | དང་པོ་དགའ་ལྡན་ལྷ་ཡི་ཡུལ་ནས་བྱོན། ། | 0:22.294 | 0:38.158 |
+| 3 | ^0-3 | གཞལ་ཡས་ཁང་དུ་མ་མ་བརྒྱད་བཞིས་མཆོད། ། | 0:38.158 | 0:54.830 |
+| 4 | ^0-4 | གྲོང་ཁྱེར་སྒོ་བཞིར་སྐྱོ་བའི་ཚུལ་བསྟན་ནས། ། | 0:54.830 | 1:11.747 |
+| 5 | ^0-5 | རྒྱལ་པོའི་ཁབ་ཏུ་གླང་ཆེན་སྨྱོན་པ་བཏུལ། ། | 1:11.747 | 1:29.454 |
+| 6 | ^0-6 | ཝཱ་ར་ཎཱ་སིར་ཆོས་ཀྱི་འཁོར་ལོ་བསྐོར། ། | 1:29.454 | 1:47.684 |
+| 7 | ^0-7 | འདི་ལྟར་བསྟན་པའི་བདག་པོ་བཅོམ་ལྡན་འདས། ། | 1:47.684 | 2:09.337 |
+| 8 | ^1-1-1 | ཅེས་པ་འདི་སློབ་དཔོན་དཔའ་བོས་མཛད་པའོ། ། |  |  |

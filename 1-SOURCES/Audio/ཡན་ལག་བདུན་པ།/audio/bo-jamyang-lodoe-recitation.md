@@ -1,6 +1,7 @@
 ---
-title: "ཡན་ལག་བདུན་པ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "The Seven Branches — recitation by Jamyang Lodoe"
+title:
+  bo: "ཡན་ལག་བདུན་པ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "The Seven Branches — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -12,6 +13,9 @@ source_description: "Single recording of the recitation of The Seven Branches by
 recording_date: 2024-02-11
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/ཡན་ལག་བདུན་པ།/audio/ཡན་ལག་བདུན་པ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:07:14.02"
 duration_seconds: 434.023

@@ -1,6 +1,7 @@
 ---
-title: "ཡོན་ཏན་གཞིར་གྱུར་མ་བཞུགས་སོ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "The Foundation of All Good Qualities — recitation by Jamyang Lodoe"
+title:
+  bo: "ཡོན་ཏན་གཞིར་གྱུར་མ་བཞུགས་སོ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "The Foundation of All Good Qualities — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -12,6 +13,9 @@ source_description: "Single recording of the recitation of The Foundation of All
 recording_date: 2024-02-03
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/ཡོན་ཏན་གཞིར་གྱུར་མ་བཞུགས་སོ། །/audio/ཡོན་ཏན་གཞིར་གྱུར་མ་བཞུགས་སོ། །.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:05:57.96"
 duration_seconds: 357.963

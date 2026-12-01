@@ -1,6 +1,7 @@
 ---
-title: "རྒྱལ་བའི་དབང་པོ་ཀློང་ཆེན་རབ་འབྱམས་ལ་བསྟོད་པ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "A Praise to Longchen Rabjam, Lord of the Victorious Ones — recitation by Jamyang Lodoe"
+title:
+  bo: "རྒྱལ་བའི་དབང་པོ་ཀློང་ཆེན་རབ་འབྱམས་ལ་བསྟོད་པ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "A Praise to Longchen Rabjam, Lord of the Victorious Ones — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of A Praise to Longchen 
 recording_date: 2024-02-04
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/རྒྱལ་བའི་དབང་པོ་ཀློང་ཆེན་རབ་འབྱམས་ལ་བསྟོད་པ།/audio/རྒྱལ་བའི་དབང་པ་ཀློང་ཆེན་རབ་འབྱམས་ལ་བསྟོད་པ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:02:03.82"
 duration_seconds: 123.829

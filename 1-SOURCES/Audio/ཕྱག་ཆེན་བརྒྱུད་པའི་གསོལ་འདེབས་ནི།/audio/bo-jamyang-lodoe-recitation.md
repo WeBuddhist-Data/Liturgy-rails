@@ -1,6 +1,7 @@
 ---
-title: "ཕྱག་ཆེན་བརྒྱུད་པའི་གསོལ་འདེབས་ནི། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "Prayer to the Mahāmudrā Lineage — recitation by Jamyang Lodoe"
+title:
+  bo: "ཕྱག་ཆེན་བརྒྱུད་པའི་གསོལ་འདེབས་ནི། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "Prayer to the Mahāmudrā Lineage — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of Prayer to the Mahāmu
 recording_date: 2024-01-25
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/ཕྱག་ཆེན་བརྒྱུད་པའི་གསོལ་འདེབས་ནི།/audio/ཕྱག་ཆེན་བརྒྱུད་པའི་གསོལ་འདེབས་ནི།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:04:30.49"
 duration_seconds: 270.492

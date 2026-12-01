@@ -1,7 +1,7 @@
 ---
-title: ཁྱུང་པོའི་སྨོན་ལམ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
-alt_titles:
-  - en: Khyungpo's Aspiration Prayer — recitation by Jamyang Lodoe
+title:
+  bo: ཁྱུང་པོའི་སྨོན་ལམ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
+  en: Khyungpo's Aspiration Prayer — recitation by Jamyang Lodoe
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -14,6 +14,9 @@ production_software: ZOOM H1essential (field recorder)
 source_description: Single recording of the recitation of Khyungpo's Aspiration Prayer by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-18 (from the BWF tags embedded in the file).
 recordings:
   - id: recitation
+    title:
+      bo: ཞལ་འདོན
+      en: Recitation
     file: 1-SOURCES/Audio/ཁྱུང་པོའི་སྨོན་ལམ།/audio/ཁྱུང་པོའི་སྨོན་ལམ།.m4a
     version: recitation
     accompaniment: false

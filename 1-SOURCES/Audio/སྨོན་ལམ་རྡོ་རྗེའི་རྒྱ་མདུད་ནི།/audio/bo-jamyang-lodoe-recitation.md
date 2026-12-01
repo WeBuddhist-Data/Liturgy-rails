@@ -1,6 +1,7 @@
 ---
-title: "སྨོན་ལམ་རྡོ་རྗེའི་རྒྱ་མདུད་ནི། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "The Secret Vajra Knot — recitation by Jamyang Lodoe"
+title:
+  bo: "སྨོན་ལམ་རྡོ་རྗེའི་རྒྱ་མདུད་ནི། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "The Secret Vajra Knot — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of The Secret Vajra Knot
 recording_date: 2024-02-08
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/སྨོན་ལམ་རྡོ་རྗེའི་རྒྱ་མདུད་ནི།/audio/སྨོལ་ལམ་རྡོ་རྗེའི་རྒྱ་མདུད་ནི།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:04:16.43"
 duration_seconds: 256.437

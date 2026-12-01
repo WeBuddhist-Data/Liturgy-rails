@@ -1,7 +1,7 @@
 ---
-title: ཀརྨ་པའི་གསོལ་འདེབས་རྒྱལ་ཀུན་ཕྲིན་ལས་གཟུགས་ཅན་མ་བཞུགས་སོ། །— སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
-alt_titles:
-  - en: Karmapa Prayer "Rgyal kun phrin las gzugs can ma" — recitation by Jamyang Lodoe
+title:
+  bo: ཀརྨ་པའི་གསོལ་འདེབས་རྒྱལ་ཀུན་ཕྲིན་ལས་གཟུགས་ཅན་མ་བཞུགས་སོ། །— སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
+  en: Karmapa Prayer "Rgyal kun phrin las gzugs can ma" — recitation by Jamyang Lodoe
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -14,6 +14,9 @@ production_software: ZOOM H1essential (field recorder)
 source_description: Single recording of the recitation of the Karmapa Prayer "Rgyal kun phrin las gzugs can ma" by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-18 (from the BWF tags embedded in the file).
 recordings:
   - id: recitation
+    title:
+      bo: ཞལ་འདོན
+      en: Recitation
     file: 1-SOURCES/Audio/ཀརྨ་པའི་གསོལ་འདེབས་རྒྱལ་ཀུན་ཕྲིན་ལས་གཟུགས་ཅན་མ་བཞུགས་སོ། །/audio/ཀརྨ་པའི་གསོལ་འདེབས་རྒྱལ་ཀུན་ཕྲིན་ལས་གཟུགས་ཅན་མ་བཞུགས་སོ།.m4a
     version: recitation
     accompaniment: false

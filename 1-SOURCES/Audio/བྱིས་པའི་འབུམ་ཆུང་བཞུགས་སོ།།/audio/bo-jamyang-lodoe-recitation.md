@@ -1,6 +1,7 @@
 ---
-title: "བྱིས་པའི་འབུམ་ཆུང་བཞུགས་སོ།། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "The Little Hundred Thousand for Children — recitation by Jamyang Lodoe"
+title:
+  bo: "བྱིས་པའི་འབུམ་ཆུང་བཞུགས་སོ།། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "The Little Hundred Thousand for Children — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of The Little Hundred Th
 recording_date: 2024-02-03
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/བྱིས་པའི་འབུམ་ཆུང་བཞུགས་སོ།།/audio/བྱིས་པའི་འབུམ་ཆུང་བཞུགས་སོ།།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:09:46.67"
 duration_seconds: 586.675

@@ -1,6 +1,7 @@
 ---
-title: "ཚད་མེད་བཞི། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "The Four Immeasurables — recitation by Jamyang Lodoe"
+title:
+  bo: "ཚད་མེད་བཞི། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "The Four Immeasurables — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of The Four Immeasurable
 recording_date: 2024-01-28
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/ཚད་མེད་བཞི།/audio/ཚད་མེད་བཞི།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:00:40.81"
 duration_seconds: 40.812

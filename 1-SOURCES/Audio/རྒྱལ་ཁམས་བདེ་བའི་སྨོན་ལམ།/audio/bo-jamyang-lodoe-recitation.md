@@ -1,6 +1,7 @@
 ---
-title: "རྒྱལ་ཁམས་བདེ་བའི་སྨོན་ལམ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "Aspiration for the Country's Welfare — recitation by Jamyang Lodoe"
+title:
+  bo: "རྒྱལ་ཁམས་བདེ་བའི་སྨོན་ལམ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "Aspiration for the Country's Welfare — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of Aspiration for the Co
 recording_date: 2024-02-04
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/རྒྱལ་ཁམས་བདེ་བའི་སྨོན་ལམ།/audio/རྒྱལ་ཁམས་བདེ་བའི་སྨོན་ལམ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:01:27.32"
 duration_seconds: 87.325

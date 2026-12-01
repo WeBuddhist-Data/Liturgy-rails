@@ -1,6 +1,7 @@
 ---
-title: "འཕགས་པ་སྤྱན་རས་གཟིགས་ཀྱི་མཚན་སྔགས། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "The Name Mantra of Noble Avalokiteshvara — recitation by Jamyang Lodoe"
+title:
+  bo: "འཕགས་པ་སྤྱན་རས་གཟིགས་ཀྱི་མཚན་སྔགས། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "The Name Mantra of Noble Avalokiteshvara — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of The Name Mantra of No
 recording_date: 2024-02-02
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/འཕགས་པ་སྤྱན་རས་གཟིགས་ཀྱི་མཚན་སྔགས།/audio/འཕགས་པ་སྤྱན་རས་གཟིགས་ཀྱི་མཚན་སྔགས།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:00:44.92"
 duration_seconds: 44.92

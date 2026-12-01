@@ -1,6 +1,7 @@
 ---
-title: "སངས་རྒྱས་ཆོས་ཚོགས་མ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "The Refuge and Bodhicitta Prayer — recitation by Jamyang Lodoe"
+title:
+  bo: "སངས་རྒྱས་ཆོས་ཚོགས་མ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "The Refuge and Bodhicitta Prayer — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of The Refuge and Bodhic
 recording_date: 2024-02-05
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/སངས་རྒྱས་ཆོས་ཚོགས་མ།/audio/སངས་རྒྱས་ཆོས་ཚོགས་མ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:00:35.25"
 duration_seconds: 35.255

@@ -1,6 +1,7 @@
 ---
-title: "རི་བོ་བསངས་མཆོད་བཞུགས་སོ༔ — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "Mountain Smoke Offering — recitation by Jamyang Lodoe"
+title:
+  bo: "རི་བོ་བསངས་མཆོད་བཞུགས་སོ༔ — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "Mountain Smoke Offering — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of Mountain Smoke Offeri
 recording_date: 2024-02-05
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/རི་བོ་བསངས་མཆོད་བཞུགས་སོ།/audio/རི་བོ་བསང་མཆོད་བཞུགས་སོ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:06:41.51"
 duration_seconds: 401.516

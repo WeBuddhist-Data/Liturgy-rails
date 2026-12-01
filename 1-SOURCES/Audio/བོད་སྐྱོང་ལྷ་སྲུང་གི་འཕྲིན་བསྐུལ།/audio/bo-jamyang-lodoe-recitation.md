@@ -1,6 +1,7 @@
 ---
-title: "བོད་སྐྱོང་ལྷ་སྲུང་གི་འཕྲིན་བསྐུལ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "Exhorting the Protectors of Tibet — recitation by Jamyang Lodoe"
+title:
+  bo: "བོད་སྐྱོང་ལྷ་སྲུང་གི་འཕྲིན་བསྐུལ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "Exhorting the Protectors of Tibet — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of Exhorting the Protect
 recording_date: 2024-01-28
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/བོད་སྐྱོང་ལྷ་སྲུང་གི་འཕྲིན་བསྐུལ།/audio/བོད་སྐྱོང་ལྷ་སྲུང་གི་འཕྲིན་བསྐུལ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:02:45.63"
 duration_seconds: 165.635

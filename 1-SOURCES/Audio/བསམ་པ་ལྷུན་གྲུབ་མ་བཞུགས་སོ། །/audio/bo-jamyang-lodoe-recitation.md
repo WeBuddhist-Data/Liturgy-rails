@@ -1,6 +1,7 @@
 ---
-title: "བསམ་པ་ལྷུན་གྲུབ་མ་བཞུགས་སོ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "The Prayer to Guru Rinpoche that Spontaneously Fulfils All Wishes — recitation by Jamyang Lodoe"
+title:
+  bo: "བསམ་པ་ལྷུན་གྲུབ་མ་བཞུགས་སོ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "The Prayer to Guru Rinpoche that Spontaneously Fulfils All Wishes — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -12,6 +13,9 @@ source_description: "Single recording of the recitation of The Prayer to Guru Ri
 recording_date: 2024-02-10
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/བསམ་པ་ལྷུན་གྲུབ་མ་བཞུགས་སོ། །/audio/བསམ་པ་ལྷུན་གྲུབ་མ་བཞུགས་སོ། །.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:10:34.63"
 duration_seconds: 634.631

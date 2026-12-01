@@ -1,6 +1,7 @@
 ---
-title: "ལྷ་མོར་བསྟོད་པ་ཡན་ལག་བདུན་པ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "Seven-Branch Praise to the Goddess — recitation by Jamyang Lodoe"
+title:
+  bo: "ལྷ་མོར་བསྟོད་པ་ཡན་ལག་བདུན་པ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "Seven-Branch Praise to the Goddess — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of Seven-Branch Praise t
 recording_date: 2024-02-05
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/ལྷ་མོར་བསྟོད་པ་ཡན་ལག་བདུན་པ།/audio/ལྷ་མོར་བསྟོད་པ་ཡན་ལག་བདུན་པ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:03:14.45"
 duration_seconds: 194.455

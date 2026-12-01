@@ -1,6 +1,7 @@
 ---
-title: "དབང་སྡུད་གསོལ་འདེབས། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-title_en: "The Great Cloud of Blessings: The Prayer which Magnetizes All that Appears and Exists — recitation by Jamyang Lodoe"
+title:
+  bo: "དབང་སྡུད་གསོལ་འདེབས། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "The Great Cloud of Blessings: The Prayer which Magnetizes All that Appears and Exists — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -13,6 +14,9 @@ source_description: "Single recording of the recitation of The Great Cloud of Bl
 recording_date: 2024-01-25
 production_software: ZOOM H1essential (field recorder)
 audio_file: "1-SOURCES/Audio/དབང་སྡུད་གསོལ་འདེབས།/audio/དབང་སྡུད་གསོལ་འདེབས།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:02:19.36"
 duration_seconds: 139.363

@@ -1,6 +1,7 @@
 ---
-title: "རླུང་རྟ་ཡར་བསྐྱེད་བསངས་མཆོད་བཞུགས་སོ། — སྐྱོར་མཁན་བློ་བཟང་གཡང་འཛོམས།"
-title_en: "Smoke Offering for Raising Windhorse — recitation by Lobsang Yangzom"
+title:
+  bo: "རླུང་རྟ་ཡར་བསྐྱེད་བསངས་མཆོད་བཞུགས་སོ། — སྐྱོར་མཁན་བློ་བཟང་གཡང་འཛོམས།"
+  en: "Smoke Offering for Raising Windhorse — recitation by Lobsang Yangzom"
 file_type: audio
 language: Tibetan
 lang_tag: bo
@@ -11,16 +12,19 @@ root_text: "[[1-SOURCES/Text/རླུང་རྟ་ཡར་བསྐྱེད
 root_text_title: "རླུང་རྟ་ཡར་བསྐྱེད་བསངས་མཆོད་བཞུགས་སོ།"
 source_description: "Single recording of the recitation of Smoke Offering for Raising Windhorse by Lobsang Yangzom."
 audio_file: "1-SOURCES/Audio/རླུང་རྟ་ཡར་བསྐྱེད་བསངས་མཆོད་བཞུགས་སོ།/audio/རླུང་རྟ་ཡར་བསྐྱེད་བསངས་མཆོད་བཞུགས་སོ།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
 accompaniment: false
 duration: "00:01:55.88"
 duration_seconds: 115.883
-format: "M4A (ALAC, lossless)"
-codec: "ALAC (Apple Lossless)"
+format: "M4A (AAC)"
+codec: "AAC-LC"
 sample_rate_hz: 48000
 channels: 2
-bit_rate_kbps: 1074
-file_size_bytes: 15560412
-sha256: 1170958b4ec839f410273bfb44dfb9fb117b5e225ad20759a70adf7fe04afbb7
+bit_rate_kbps: 128
+file_size_bytes: 1876597
+sha256: bdca7abdbb401469ec3c13d7f07bf18910c29e87325e2c5aa27079dcee0491f8
 file_creation_time: "2026-02-04T16:30:22.000000Z"
 testing_audio_id: nTMF6GuBEDGCTMNAJiXN7
 testing_recording_id: MQVhObnOIUqin5UVPWlyi
@@ -35,7 +39,7 @@ Uploaded to **testing** (testing.library.webuddhist.com) on 2026-11-23, not to p
 
 | Version    | File | Duration | Format |
 | ---------- | ---- | -------- | ------ |
-| Recitation | `རླུང་རྟ་ཡར་བསྐྱེད་བསངས་མཆོད་བཞུགས་སོ།.m4a` | 1:55.88 | M4A / ALAC, 48000 Hz, stereo |
+| Recitation | `རླུང་རྟ་ཡར་བསྐྱེད་བསངས་མཆོད་བཞུགས་སོ།.m4a` | 1:55.88 | AAC 128 kbps / 48 kHz, stereo |
 
 ## Recitation
 
