@@ -167,8 +167,7 @@ def check_metadata(n: an.AudioNote, r: Report):
     check_title_keys(n.title, "title", r)
     if n.title and n.language and n.language in LANGUAGE_VALUES and n.language not in n.title:
         r.error("title-own-lang", f"title has no `{n.language}:` entry, the audio's own language (lang_tag)")
-    if n.title and "en" not in n.title:
-        r.warn("title-en", "no English title: add `en:` to the title map")
+    # titles in other languages (en, …) are extra: none is required
     if n.title_legacy:
         r.warn("title-form", f"title written the old way ({', '.join(n.title_legacy)}): write one map, "
                "`title:` with `bo: …` and `en: …` under it")

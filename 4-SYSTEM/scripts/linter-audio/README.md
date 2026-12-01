@@ -66,7 +66,7 @@ file checks; a missing file is a warning (an error with `--require-file`).
 | Field | Rule |
 |-------|------|
 | `file_type` | must be `audio` (E) |
-| `title` | the audio's title (the performance), a map keyed by language: `title:` then `bo: …` / `en: …` under it, the shape the API stores. No entry for the audio's own language (`lang_tag`) → E; key not a known language code → E; no `en` → W; missing → W, the audio has no title |
+| `title` | the audio's title (the performance), a map keyed by language: `title:` then `bo: …` / `en: …` under it, the shape the API stores. No entry for the audio's own language (`lang_tag`) → E; titles in other languages (`en`, …) are extra, none required; key not a known language code → E; missing → W, the audio has no title |
 | `title` (older forms) | still read, → W `title-form`: a plain string (keyed by `lang_tag`) with the English in `title_en` or `alt_titles: [{en: …}]`. The audio API has no alt titles: every language goes into `title` |
 | `lang_tag` | known language code (E); missing → W (the API uses the text's language) |
 | `license` | **required** (E): the API stores `public` when none is sent, which nobody stated. Use `unknown` if it is not known. Must be one of `cc0 public cc-by cc-by-sa cc-by-nd cc-by-nc cc-by-nc-sa cc-by-nc-nd copyrighted unknown` |
