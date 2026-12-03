@@ -7,7 +7,7 @@ language: Tibetan
 lang_tag: bo
 artist: Jamyang Lodoe [op:ttTU5oD1uwtnGAjZ09IqN]
 performance_type: recitation
-license: cc-by
+license: public
 root_text: "[[1-SOURCES/Text/ཞབས་བརྟན་གསོལ་འདེབས་འཆི་མེད་གྲུབ་པ་ཞེས་བྱ་བ་བཞུགས་སོ།]]"
 root_text_title: "ཞབས་བརྟན་གསོལ་འདེབས་འཆི་མེད་གྲུབ་པ་ཞེས་བྱ་བ་བཞུགས་སོ། །"
 source_description: "Single recording of the recitation of Accomplishing Immortality: A Prayer for Long Life by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-29 (from the BWF tags embedded in the file)."

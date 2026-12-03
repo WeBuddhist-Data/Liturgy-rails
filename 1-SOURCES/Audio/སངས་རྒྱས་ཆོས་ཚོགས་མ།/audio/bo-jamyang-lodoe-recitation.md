@@ -7,7 +7,7 @@ language: Tibetan
 lang_tag: bo
 artist: Jamyang Lodoe [op:ttTU5oD1uwtnGAjZ09IqN]
 performance_type: recitation
-license: cc-by
+license: public
 root_text: "[[1-SOURCES/Text/སངས་རྒྱས་ཆོས་ཚོགས་མ།]]"
 root_text_title: "སངས་རྒྱས་ཆོས་ཚོགས་མ།"
 source_description: "Single recording of the recitation of The Refuge and Bodhicitta Prayer by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-02-05 (from the BWF tags embedded in the file)."

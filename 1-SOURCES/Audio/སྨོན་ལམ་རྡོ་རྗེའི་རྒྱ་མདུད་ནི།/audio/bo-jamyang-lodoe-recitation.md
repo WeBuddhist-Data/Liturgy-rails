@@ -7,7 +7,7 @@ language: Tibetan
 lang_tag: bo
 artist: Jamyang Lodoe [op:ttTU5oD1uwtnGAjZ09IqN]
 performance_type: recitation
-license: cc-by
+license: public
 root_text: "[[1-SOURCES/Text/སྨོན་ལམ་རྡོ་རྗེའི་རྒྱ་མདུད་ནི།]]"
 root_text_title: "སྨོན་ལམ་རྡོ་རྗེའི་རྒྱ་མདུད་ནི།"
 source_description: "Single recording of the recitation of The Secret Vajra Knot by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-02-08 (from the BWF tags embedded in the file)."

@@ -7,7 +7,7 @@ language: Tibetan
 lang_tag: bo
 artist: Jamyang Lodoe [op:ttTU5oD1uwtnGAjZ09IqN]
 performance_type: recitation
-license: cc-by
+license: public
 root_text: "[[1-SOURCES/Text/མྱུར་མཛད་རྣམ་གསུམ་བཞུགས་སོ།]]"
 root_text_title: "མྱུར་མཛད་རྣམ་གསུམ་བཞུགས་སོ། །"
 source_description: "Single recording of the recitation of The Three Praises to the Swift-Acting Protector by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-28 (from the BWF tags embedded in the file)."

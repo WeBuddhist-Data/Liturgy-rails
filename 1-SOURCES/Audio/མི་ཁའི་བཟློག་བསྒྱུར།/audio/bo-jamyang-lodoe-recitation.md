@@ -7,7 +7,7 @@ language: Tibetan
 lang_tag: bo
 artist: Jamyang Lodoe [op:ttTU5oD1uwtnGAjZ09IqN]
 performance_type: recitation
-license: cc-by
+license: public
 root_text: "[[1-SOURCES/Text/མི་ཁའི་བཟློག་བསྒྱུར།]]"
 root_text_title: "མི་ཁའི་བཟློག་བསྒྱུར།"
 source_description: "Single recording of the recitation of Averting and Reversing Gossip by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-28 (from the BWF tags embedded in the file)."

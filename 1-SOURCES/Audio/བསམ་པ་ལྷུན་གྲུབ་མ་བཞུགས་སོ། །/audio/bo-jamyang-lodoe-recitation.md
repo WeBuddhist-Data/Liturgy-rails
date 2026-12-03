@@ -28,7 +28,7 @@ file_size_bytes: 10274204
 sha256: bf748898d1c666e6794add7f3c30874d59742da3b5841ef77acb3ca26fa09312
 recording_time: "18:26:55"
 scene: "100224-182655"
-license: cc-by
+license: public
 ---
 
 # བསམ་པ་ལྷུན་གྲུབ་མ་བཞུགས་སོ། — Jamyang Lodoe

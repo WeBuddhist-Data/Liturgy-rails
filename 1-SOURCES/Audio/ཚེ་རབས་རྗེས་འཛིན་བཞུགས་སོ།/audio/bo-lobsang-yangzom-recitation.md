@@ -7,7 +7,7 @@ language: Tibetan
 lang_tag: bo
 artist: Lobsang Yangzom [op:CwoM8wdlQcinlwNg7Cx1b]
 performance_type: recitation
-license: cc-by
+license: public
 root_text: "[[1-SOURCES/Text/ཚེ་རབས་རྗེས་འཛིན་བཞུགས་སོ།]]"
 root_text_title: "ཚེ་རབས་རྗེས་འཛིན་བཞུགས་སོ།"
 source_description: "Single recording of the recitation of A Prayer to Be Cared For Throughout All My Lives by Lobsang Yangzom."

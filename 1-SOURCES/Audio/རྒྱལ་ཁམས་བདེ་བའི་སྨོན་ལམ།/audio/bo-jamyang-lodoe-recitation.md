@@ -7,7 +7,7 @@ language: Tibetan
 lang_tag: bo
 artist: Jamyang Lodoe [op:ttTU5oD1uwtnGAjZ09IqN]
 performance_type: recitation
-license: cc-by
+license: public
 root_text: "[[1-SOURCES/Text/རྒྱལ་ཁམས་བདེ་བའི་སྨོན་ལམ།]]"
 root_text_title: "རྒྱལ་ཁམས་བདེ་བའི་སྨོན་ལམ།"
 source_description: "Single recording of the recitation of Aspiration for the Country's Welfare by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-02-04 (from the BWF tags embedded in the file)."
