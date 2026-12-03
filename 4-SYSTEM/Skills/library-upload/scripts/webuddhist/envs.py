@@ -63,8 +63,8 @@ class Env:
         key = self.api_key()
         if key:
             h["X-API-Key"] = key
-        if os.environ.get("WEBUDDHIST_APP"):
-            h["X-Application"] = os.environ["WEBUDDHIST_APP"]
+        # The library requires X-Application on some endpoints (e.g. /v2/tags); ours is "webuddhist".
+        h["X-Application"] = os.environ.get("WEBUDDHIST_APP") or "webuddhist"
         return h
 
 

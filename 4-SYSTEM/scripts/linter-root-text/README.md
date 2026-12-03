@@ -1,38 +1,118 @@
 # Linter — Root Text
 
-Validates vault source files (`.md`) and produces a structured JSON payload ready for the API.
+Checks a vault source file (`.md`) against the API schemas and writes a JSON payload ready to submit to the API.
+
+Use it for root texts, editions and translations. Commentaries have their own linter (`linter-commentary`).
 
 ## What it does
 
-1. Reads the YAML frontmatter from the source `.md` file
-2. Validates required fields (`title`, `language`, `license`, `category_id`, `source`, `edition_type`, etc.). Author/translator are optional for now — missing ones produce a warning
-3. Looks up the author/translator in the persons API; if not found, searches BDRC. Persons without a resolved id are skipped with a warning
-4. Uses `title` and `alt_titles` from the YAML frontmatter as-is (no BDRC work search)
-5. For translation files, auto-resolves `translation_of` from the root text's `text_id`
-6. For commentary files, auto-resolves `commentary_of` from the root text's `text_id`
-7. Patches the source file in place for fields that can be auto-resolved (`lang_tag`, `language`, `translation_of`, `category_id`)
-8. Writes output to `output/<stem>.lint.json` on success, or `output/<stem>.lint.errors.json` on failure
+1. Reads the YAML frontmatter and body of the file
+2. For `file_type: translation`, follows `root_text` to the file being translated and, in the output payload:
+   - sets `translation_of` from that file's `text_id` (warning if it has none)
+   - copies its `category_id` when the translation has none
+3. Validates the text metadata (see [Rules](#rules))
+4. For `file_type` `root-text`, `edition` or `translation`, also validates the edition body and the table of contents. Other file types get the metadata check only
+5. Adds each author/translator that has a `[bdrc:ID]` or `[op:ID]` tag to `contributions`. Names are never looked up: anyone without an id is left out with a warning
+6. Writes `output/<stem>.lint.json` on success, or `output/<stem>.lint.errors.json` on failure
+7. Patches the source file's frontmatter in place: `language` (code → name) and `lang_tag` (set from `language`)
+
+> The linter edits the source file (step 7). Run it on a copy, or commit first, if the file must not change.
+
+## Rules
+
+### Text metadata
+
+| Field | Rule |
+|-------|------|
+| `title` | Required. A string, or an object of `{lang: title}` |
+| `alt_titles` | Optional (warning if missing). Preferred: a list of `{lang: title}` items, one per title, any language (`- bo: "…"`, `- en: "…"`). A bare string or list of strings is still accepted and keyed with the file's own language |
+| `language` | Required: a language code or name known to the API. If missing, it is inferred from a valid `lang_tag` |
+| `lang_tag` | If set, must be a known language code |
+| `category_id` | Required |
+| `license` | Required. One of `cc0`, `public`, `cc-by`, `cc-by-sa`, `cc-by-nd`, `cc-by-nc`, `cc-by-nc-sa`, `cc-by-nc-nd`, `copyrighted`, `unknown` |
+| `root_text` | Required when `file_type: translation` |
+| `author` / `translator` | Optional (warning if both missing). See [Contributors](#contributors) |
+| `bdrc_work_id` (or `bdrc`) | Optional. Passed through as `bdrc`; never looked up by title |
+| `wiki`, `date`, `commentary_of`, `translation_of` | Optional strings |
+| `tag_ids` | Optional. A list of tag ids, even for one tag: `tag_ids: [296WZOr8MXWteSqBBI7pl]` or `tag_ids: [id1, id2]`. Each id is a string with no spaces, listed once. Quote an id YAML would read as something else (`"123456"`, `"yes"`). A bare `tag_ids: id` is an error. Passed through to `text_input` as written |
+
+Pali (`pi`) titles must be in Roman script; see [Titles](#titles).
+
+### Edition
+
+- `source` or `source_url` is required and must be an `http://` or `https://` URL
+- `lang_tag` or `language` is required
+- `edition_type`, if set, must be `diplomatic`, `critical` or `collated`; anything other than `critical` gives a warning
+- The body must not be empty
+- Blocks are separated by blank lines. Every block must end with a block ID (`^ref`), except blocks that contain only transclusions (`![[...#^ref]]`), which are skipped
+- A heading is a block of its own: a blank line before and after it. A heading with text, a transclusion or another heading on the line next to it is an error, because the parser would drop the text from the edition or the heading from the TOC
+- Heading IDs may have any number of parts (`^n-n-n-…`); content IDs may have at most 3 (`^n-n-n`)
+- Block IDs must be unique (headings and content are checked separately)
+- `<small>…</small>` (yigchung) tags must pair up: a `</small>` with no open `<small>`, a `<small>` inside an open run, or a `<small>` not closed by the end of its block (or of its heading line) is an error. A run may continue onto the next line of the same block. The parser turns each run into a yigchung annotation, so a stray tag would put marks on the wrong text
+- Footnotes (durchens): every marker `[^n]` needs a definition `[^n]: note`, a label may be defined only once, a note may not be empty, and a marker must have text before it (errors). Definitions are taken out before the block checks, so they need no block ID. Warnings: a definition never marked, a label marked twice, a marker in a heading, and a note whose lemma (the text before `༼`) does not end at the marker, or that has no `༼` at all. In those cases the parser spans the syllable before the marker instead. See `parser-root-text`'s README, *Durchens*
+
+### Table of contents
+
+- The file must have at least one heading
+- The first heading must be level 1 (`#`)
+- Every heading must end with a block ID
+- Heading levels must not skip (e.g. `###` directly after `#`)
+
+### Contributors
+
+`author` and `translator` may list several names separated by `,` or `;`. Each name needs an id tag to be included:
+
+| Value | Result |
+|-------|--------|
+| `Name [bdrc:P1234]` | person with that BDRC id |
+| `Name [op:ID]` | person with that API id |
+| `[op:ID]` (no name) or `rails` | AI contributor |
+| `[FILL ...]` | ignored |
+| `Name` (no id) | skipped, with the warning `no BDRC or OP id provided` |
+
+The `… in English` / `…_in_english` variants of these fields take priority when set.
+
+### Titles
+
+A plain `title` is keyed by the text's own language code (`lang_tag`, or `language` if `lang_tag` is not set), with no script suffix, and kept in the script it is written in. Write each alternative title with its own language key; those keys are kept as written:
+
+```yaml
+lang_tag: sa
+title: बोधिचर्यावतार
+alt_titles:
+  - sa: "bodhicaryāvatāra"
+  - bo: "བྱང་ཆུབ་སེམས་དཔའི་སྤྱོད་པ་ལ་འཇུག་པ།"
+  - en: "Entering the Way of the Bodhisattva"
+```
+
+→ `title: {"sa": "बोधिचर्यावतार"}`, `alt_titles: [{"sa": "bodhicaryāvatāra"}, {"bo": "…"}, {"en": "…"}]`, `language: "sa"`. A bare alt title (`- bodhicaryāvatāra`) still works and gets the text's own key (`sa`).
+
+- **Exception — Pali:** titles are still keyed `pi`, but must be written in Roman script (e.g. IAST: `Dhammasaṅgaṇī`). Any non-Latin letter (Sinhala, Thai, Burmese, Devanagari, …) is an error
+- `title_in_english` (or `title in English`) is added under `en`
+- Titles given as a `{lang: title}` object are kept, but script-suffixed keys are reduced to the language code (`sa-x-iast` → `sa`, `pi-x-iast` → `pi`)
+- **Every language key is checked against the language list from the API** (`/v2/languages`, the same list used for `language` and `lang_tag`). A key that is not a known code — `bod` instead of `bo`, `english` instead of `en` — is an error naming the field, the bad key and the valid codes. A script-suffixed key is checked on its base (`sa-x-iast` → `sa`). If the API cannot be reached, the run says so and falls back to the cached list in `languages.py`, which may not know a recently added code
+- Tibetan titles written in Wylie (e.g. `kun dpal spyod 'jug`) are converted to Unicode (needs `pyewts`)
 
 ## Output
 
 ```
 output/
-  <stem>.lint.json          # on success — contains text_input payload
-  <stem>.lint.errors.json   # on failure — contains errors and notes
+  <stem>.lint.json          # success: text_input payload, notes, warnings
+  <stem>.lint.errors.json   # failure: errors, notes, warnings, resolved payload
 ```
 
-The `text_input` block in the output is what gets submitted to the API to create a text.
+The `text_input` block is what gets submitted to the API to create the text.
 
 ## Files
 
 | File | Role |
 |------|------|
-| `lint_text_input.py` | Entry point — reads source file, runs validation, writes output |
-| `build.py` | Builds the `text_input` payload from validated data |
-| `validate.py` | Field-level validation rules |
-| `lookup.py` | Person lookups via API / BDRC |
+| `lint_text_input.py` | Entry point — reads the file, runs validation, writes output, patches the source |
+| `build.py` | Builds the `text_input` payload |
+| `validate.py` | Validation rules |
+| `lookup.py` | Person lookups via the persons API / BDRC — no longer used |
 | `constants.py` | API endpoints, allowed values, field lists |
-| `languages.py` | Auto-generated language code/name mappings |
+| `languages.py` | Language codes/names, refreshed from the API on each run |
 | `requirements.txt` | Python dependencies |
 
 ## Requirements
@@ -41,43 +121,24 @@ The `text_input` block in the output is what gets submitted to the API to create
 pip install -r requirements.txt
 ```
 
-Requires Python 3.8+.
+Python 3.8+. Network access is only used to refresh the language list; without it the linter uses the saved `languages.py`.
 
 ## How to run
 
-Run from the project root (`bodhisattvacharyavatara-rails/`):
+Run from the vault root (the folder that contains `1-SOURCES/` and `4-SYSTEM/`). Several files can be passed at once:
 
 ```bash
-python3 4-SYSTEM\scripts\linter-root-text\lint_text_input.py "1-SOURCES\Text\BCAV08_SH_sk.md"
+python3 4-SYSTEM\scripts\linter-root-text\lint_text_input.py "1-SOURCES\Text\<lang>-<title>.md"
 ```
 
-You can also pass multiple files or a directory:
-
-```bash
-python3 4-SYSTEM\scripts\linter-root-text\lint_text_input.py "1-SOURCES\Text\*.md"
-```
+Then run `parser-root-text` on the file and its `.lint.json`.
 
 ## Source file format
 
-See `4-SYSTEM/Templates/FILE_YAML_PROPERTIES.md` for the required YAML properties for each file type (`root-text`, `translation`, `commentary`).
+See `4-SYSTEM/Templates/FILE_YAML_PROPERTIES.md` for the YAML properties of each file type.
 
 ## Notes
 
-- Tibetan titles in Wylie romanization (e.g. `kun dpal spyod 'jug`) are auto-converted to Unicode in the output
-- `title` must be set in the YAML. `alt_titles` is optional for now (warning if missing). Neither is looked up from BDRC
-- `alt_titles` are variants in the **same language** as the file (`lang_tag`). Use a string or a list of strings; each is wrapped with the title script tag for the API (`sa` → `sa-x-iast`; other langs use `lang_tag` as-is):
-
-  ```yaml
-  lang_tag: sa
-  title: bodhisattvacaryāvatāra
-  alt_titles:
-    - Bodhi(sattva)caryāvatāra
-    - bodhicaryāvatāra
-  ```
-
-  → `title: {"sa-x-iast": "bodhisattvacaryāvatāra"}`, `language: "sa"`
-  Sanskrit title/alt text must be Latin/IAST; Devanagari is rejected with an ERROR.
-
-- If `bdrc_work_id` (or `bdrc`) is set in the YAML, it is passed through to the API payload as `bdrc`; it is never resolved by title search
-- The source file title is never overwritten by the linter
-- After the text, edition, and TOC are created in the API, save the returned IDs back to the source file as `text_id`, `edition_id`, and `toc_id`
+- The source file's `title` is never overwritten
+- Set `text_id` on the root text before linting its translations, otherwise `translation_of` stays empty
+- After the text, edition and TOC are created in the API, save the returned ids back to the source file as `text_id`, `edition_id` and `toc_id`
