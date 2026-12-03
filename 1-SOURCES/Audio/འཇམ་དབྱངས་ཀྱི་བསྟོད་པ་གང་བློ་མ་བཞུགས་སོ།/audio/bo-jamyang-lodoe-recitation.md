@@ -7,7 +7,7 @@ language: Tibetan
 lang_tag: bo
 artist: Jamyang Lodoe [op:ttTU5oD1uwtnGAjZ09IqN]
 performance_type: recitation
-license: cc-by
+license: public
 root_text: "[[1-SOURCES/Text/འཇམ་དབྱངས་ཀྱི་བསྟོད་པ་གང་བློ་མ་བཞུགས་སོ།]]"
 root_text_title: "འཇམ་དབྱངས་ཀྱི་བསྟོད་པ་གང་བློ་མ་བཞུགས་སོ།"
 source_description: "Single recording of the recitation of The Praise to Mañjuśrī—Glorious Wisdom's Excellent Qualities by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-02-01 (from the BWF tags embedded in the file)."

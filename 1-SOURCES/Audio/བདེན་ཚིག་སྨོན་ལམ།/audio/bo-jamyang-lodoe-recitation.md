@@ -7,7 +7,7 @@ language: Tibetan
 lang_tag: bo
 artist: Jamyang Lodoe [op:ttTU5oD1uwtnGAjZ09IqN]
 performance_type: recitation
-license: cc-by
+license: public
 root_text: "[[1-SOURCES/Text/བདེན་ཚིག་སྨོན་ལམ།]]"
 root_text_title: "བདེན་ཚིག་སྨོན་ལམ།"
 source_description: "Single recording of the recitation of The Prayer of the Words of Truth by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-26 (from the BWF tags embedded in the file)."

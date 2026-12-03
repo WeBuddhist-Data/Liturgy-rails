@@ -7,7 +7,7 @@ language: Tibetan
 lang_tag: bo
 artist: Lobsang Yangzom [op:CwoM8wdlQcinlwNg7Cx1b]
 performance_type: recitation
-license: cc-by
+license: public
 root_text: "[[1-SOURCES/Text/དབྱངས་ཅན་མའི་བསྟོད་པ་བཞུགས་སོ།]]"
 root_text_title: "དབྱངས་ཅན་མའི་བསྟོད་པ་བཞུགས་སོ།"
 source_description: "Single recording of the recitation of Praise of Sarasvatī by Lobsang Yangzom."

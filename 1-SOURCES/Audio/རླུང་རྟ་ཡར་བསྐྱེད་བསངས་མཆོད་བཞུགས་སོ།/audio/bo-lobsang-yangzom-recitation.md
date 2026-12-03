@@ -7,7 +7,7 @@ language: Tibetan
 lang_tag: bo
 artist: Lobsang Yangzom [op:CwoM8wdlQcinlwNg7Cx1b]
 performance_type: recitation
-license: cc-by
+license: public
 root_text: "[[1-SOURCES/Text/རླུང་རྟ་ཡར་བསྐྱེད་བསངས་མཆོད་བཞུགས་སོ།]]"
 root_text_title: "རླུང་རྟ་ཡར་བསྐྱེད་བསངས་མཆོད་བཞུགས་སོ།"
 source_description: "Single recording of the recitation of Smoke Offering for Raising Windhorse by Lobsang Yangzom."

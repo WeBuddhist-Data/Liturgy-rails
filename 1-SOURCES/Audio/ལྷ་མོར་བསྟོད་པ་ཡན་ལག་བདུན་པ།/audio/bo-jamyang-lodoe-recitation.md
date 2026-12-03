@@ -7,7 +7,7 @@ language: Tibetan
 lang_tag: bo
 artist: Jamyang Lodoe [op:ttTU5oD1uwtnGAjZ09IqN]
 performance_type: recitation
-license: cc-by
+license: public
 root_text: "[[1-SOURCES/Text/ལྷ་མོར་བསྟོད་པ་ཡན་ལག་བདུན་པ།]]"
 root_text_title: "ལྷ་མོར་བསྟོད་པ་ཡན་ལག་བདུན་པ།"
 source_description: "Single recording of the recitation of Seven-Branch Praise to the Goddess by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-02-05 (from the BWF tags embedded in the file)."
