@@ -11,10 +11,14 @@
             "id": "4f6cd07f9a8893bc",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "0-INBOX/Text 1/ཀརྨ་པའི་གསོལ་འདེབས་རྒྱལ་ཀུན་ཕྲིན་ལས་གཟུགས་ཅན་མ་བཞུགས་སོ། །.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "ཀརྨ་པའི་གསོལ་འདེབས་རྒྱལ་ཀུན་ཕྲིན་ལས་གཟུགས་ཅན་མ་བཞུགས་སོ། །"
             }
           }
         ]
@@ -192,8 +196,11 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "3ec047b4d4b36409",
+  "active": "4f6cd07f9a8893bc",
   "lastOpenFiles": [
+    "0-INBOX/Text 1/ཀྱེ་རྡོར་ལམ་དུས་མ་ནོར་དོན་གསལ།.md",
+    "1-SOURCES/Text/པདྨ་མཁའ་འགྲོའི་རིགས་བྱེད་རྩལ་གྱི་བསང་མཆོད་པདྨའི་དྲྭ་བ་བཞུགས་སོ།.md",
+    "1-SOURCES/Text/པོ་བསྟོད།.md",
     "0-INBOX/Text 2/སྙིང་ཐིག་སྔོན་འགྲོའི་ངག་འདོན། (ཡིག་འབྲི་ཡག་པོ་མེད།).md",
     "0-INBOX/Text 2/སྐོང་བཤགས་རྡོ་རྗེའི་ཐོལ་གླུ། (མ་དཔེ་དང་བསྡུར་དགོས།).md",
     "0-INBOX/Text 1/སྟོབས་ལྡན་འོད་འབར་རྒྱལ་མཚན་གསོལ་མཆོད་དགེ་ལེགས་རྒྱ་མཚོའི་སྤྲིན་ཕུང་།.md",
@@ -218,15 +225,12 @@
     "0-INBOX/Text 1/སངས་རྒྱས་ཀླུ་དབང་རྒྱལ་པོའི་བསྟོད་པ་ཀླུ་སྒྲུབ་ལུགས་སུ་བསྒྲུབས་པ།.md",
     "4-SYSTEM/Skills/convert-audio/SKILL.md",
     "4-SYSTEM/scripts/parser-root-text/durchen.py",
-    "4-SYSTEM/scripts/parser-root-text/UPSTREAM.md",
     "4-SYSTEM/reports/prod/segment-id-remap-translations-2026-11-25.json",
     "4-SYSTEM/reports/prod/segment-id-remap-text5-2026-11-25.json",
     "4-SYSTEM/reports/prod/segment-id-remap-text4-2026-11-25.json",
     "4-SYSTEM/reports/prod/segment-id-remap-text3-2026-11-25.json",
     "4-SYSTEM/reports/prod/segment-id-remap-text2-2026-11-25.json",
     "4-SYSTEM/reports/prod/segment-id-remap-text1-2026-11-25.json",
-    "4-SYSTEM/reports/dev/text-replace-renumber.md",
-    "4-SYSTEM/reports/colophon-back-matter-reupload.md",
     "4-SYSTEM/Skills/segment-mapping/scripts/renumber_to_root.py",
     "0-INBOX/Audio 1",
     "0-INBOX/New folder",
