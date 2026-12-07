@@ -1,42 +1,34 @@
 ---
 title:
-  bo: དཔལ་ས་སྐྱ་པའི་བསྟན་པ་དར་ཞིང་རྒྱས་པའི་སྨོན་ལམ་འཇམ་དབྱངས་བླ་མ་དགྱེས་པའི་ཞལ་ལུང་ཞེས་བྱ་བ་བཞུགས་སོ། ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
-  en: Prayer for the Flourishing of the Sakya Teachings — recitation by Jamyang Lodoe
+  bo: "དཔལ་ས་སྐྱ་པའི་བསྟན་པ་དར་ཞིང་རྒྱས་པའི་སྨོན་ལམ་འཇམ་དབྱངས་བླ་མ་དགྱེས་པའི་ཞལ་ལུང་ཞེས་བྱ་བ་བཞུགས་སོ། ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  en: "Prayer for the Flourishing of the Sakya Teachings — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
 lang_tag: bo
 artist: Jamyang Lodoe [op:ttTU5oD1uwtnGAjZ09IqN]
 performance_type: recitation
+license: public
 root_text: "[[1-SOURCES/Text/དཔལ་ས་སྐྱ་པའི་བསྟན་པ་དར་ཞིང་རྒྱས་པའི་སྨོན་ལམ་འཇམ་དབྱངས་བླ་མ་དགྱེས་པའི་ཞལ་ལུང་ཞེས་བྱ་བ་བཞུགས་སོ། །]]"
-root_text_title: དཔལ་ས་སྐྱ་པའི་བསྟན་པ་དར་ཞིང་རྒྱས་པའི་སྨོན་ལམ་འཇམ་དབྱངས་བླ་མ་དགྱེས་པའི་ཞལ་ལུང་ཞེས་བྱ་བ་བཞུགས་སོ། །
+root_text_title: "དཔལ་ས་སྐྱ་པའི་བསྟན་པ་དར་ཞིང་རྒྱས་པའི་སྨོན་ལམ་འཇམ་དབྱངས་བླ་མ་དགྱེས་པའི་ཞལ་ལུང་ཞེས་བྱ་བ་བཞུགས་སོ། །"
+source_description: "Single recording of the recitation of the Prayer for the Flourishing of the Sakya Teachings by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-18. The file carries no recorder tags; the date, time and device come from the same session's earlier export, and the embedded creation time (2026-12-07) is that of this M4A export."
 recording_date: 2024-01-18
 production_software: ZOOM H1essential (field recorder)
-source_description: Single recording of the recitation of the Prayer for the Flourishing of the Sakya Teachings by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-18 (from the BWF tags embedded in the file).
-recordings:
-  - id: recitation
-    title:
-      bo: ཞལ་འདོན
-      en: Recitation
-    file: 1-SOURCES/Audio/དཔལ་ས་སྐྱ་པའི་བསྟན་པ་དར་ཞིང་རྒྱས་པའི་སྨོན་ལམ།/audio/དཔལ་ས་སྐྱ་པའི་བསྟན་པ་དར་ཞིང་རྒྱས་པའི་སྨོན་ལམ།.m4a
-    version: recitation
-    accompaniment: false
-    duration: 00:07:18.17
-    duration_seconds: 438.168
-    format: M4A (AAC)
-    codec: AAC-LC
-    sample_rate_hz: 48000
-    channels: 2
-    bit_rate_kbps: 128
-    file_size_bytes: 7093893
-    sha256: 2176f4a6275b359632143a117f48d7e2d27ed2db83d9b832de9ba431c3e91a3e
-    embedded_tags:
-      encoded_by: ZOOM H1essential
-      date: 2024-01-18
-      creation_time: 05:18:39
-      coding_history: A=PCM,F=48000,W=32,M=stereo,T=ZOOM H1essential;VERSION=1.10;
-Timestamp: pending
-license: public
-status: draft
+audio_file: "1-SOURCES/Audio/དཔལ་ས་སྐྱ་པའི་བསྟན་པ་དར་ཞིང་རྒྱས་པའི་སྨོན་ལམ།/audio/དཔལ་ས་སྐྱ་པའི་བསྟན་པ་དར་ཞིང་རྒྱས་པའི་སྨོན་ལམ་འཇམ་དབྱངས་བླ་མ་དགྱིས་པའི་ཞལ་ལུང་ཞེས་བྱ་བ་བཞུགས་སོ།།.m4a"
+recording_title:
+  bo: ཞལ་འདོན
+  en: Recitation
+accompaniment: false
+duration: "00:08:43.61"
+duration_seconds: 523.609
+format: "M4A (AAC)"
+codec: "AAC-LC"
+sample_rate_hz: 48000
+channels: 2
+bit_rate_kbps: 128
+file_size_bytes: 8477067
+sha256: c5cf308a82a97cff98d98e878df6c7f7f781986c283c027ac78f99fb22902012
+recording_time: "05:18:39"
+scene:
 ---
 
 # དཔལ་ས་སྐྱ་པའི་བསྟན་པ་དར་ཞིང་རྒྱས་པའི་སྨོན་ལམ། — Jamyang Lodoe
@@ -45,15 +37,15 @@ One recording of the root text [[1-SOURCES/Text/དཔལ་ས་སྐྱ་�
 
 | Version    | File | Duration | Format |
 | ---------- | ---- | -------- | ------ |
-| Recitation | `དཔལ་ས་སྐྱ་པའི་བསྟན་པ་དར་ཞིང་རྒྱས་པའི་སྨོན་ལམ།.m4a` | 7:18.17 | AAC 128 kbps / 48 kHz, stereo |
+| Recitation | `དཔལ་ས་སྐྱ་པའི་བསྟན་པ་དར་ཞིང་རྒྱས་པའི་སྨོན་ལམ་འཇམ་དབྱངས་བླ་མ་དགྱིས་པའི་ཞལ་ལུང་ཞེས་བྱ་བ་བཞུགས་སོ།།.m4a` | 8:43.61 | AAC 128 kbps / 48 kHz, stereo |
 
 ## Recitation
 
-![[1-SOURCES/Audio/དཔལ་ས་སྐྱ་པའི་བསྟན་པ་དར་ཞིང་རྒྱས་པའི་སྨོན་ལམ།/audio/དཔལ་ས་སྐྱ་པའི་བསྟན་པ་དར་ཞིང་རྒྱས་པའི་སྨོན་ལམ།.m4a]]
+![[1-SOURCES/Audio/དཔལ་ས་སྐྱ་པའི་བསྟན་པ་དར་ཞིང་རྒྱས་པའི་སྨོན་ལམ།/audio/དཔལ་ས་སྐྱ་པའི་བསྟན་པ་དར་ཞིང་རྒྱས་པའི་སྨོན་ལམ་འཇམ་དབྱངས་བླ་མ་དགྱིས་པའི་ཞལ་ལུང་ཞེས་བྱ་བ་བཞུགས་སོ།།.m4a]]
 
 ## Mapping
 
-Total duration 7:18.17. Start/End to be filled from the audio (mm:ss.s).
+Total duration 8:43.61. Start/End to be filled from the audio (mm:ss.s). Section numbers follow the block IDs (`^n`) of the root text.
 
 | #   | Section | Text (first line) | Start | End |
 | --- | ------- | ----------------- | ----- | --- |

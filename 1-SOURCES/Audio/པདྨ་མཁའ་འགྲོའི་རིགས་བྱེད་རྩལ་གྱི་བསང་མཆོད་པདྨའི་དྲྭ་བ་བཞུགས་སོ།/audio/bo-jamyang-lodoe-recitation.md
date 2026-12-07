@@ -10,23 +10,23 @@ performance_type: recitation
 license: public
 root_text: "[[1-SOURCES/Text/པདྨ་མཁའ་འགྲོའི་རིགས་བྱེད་རྩལ་གྱི་བསང་མཆོད་པདྨའི་དྲྭ་བ་བཞུགས་སོ།]]"
 root_text_title: "པདྨ་མཁའ་འགྲོའི་རིགས་བྱེད་རྩལ་གྱི་བསང་མཆོད་པདྨའི་དྲྭ་བ་བཞུགས་སོ།"
-source_description: "Single recording of the recitation of Sang Offering to Kurukullā by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-25 (from the BWF tags embedded in the file)."
+source_description: "Single recording of the recitation of Sang Offering to Kurukullā by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-25. The file carries no recorder tags; the date, time and device come from the same session's earlier export, and the embedded creation time (2026-12-07) is that of this M4A export."
 recording_date: 2024-01-25
 production_software: ZOOM H1essential (field recorder)
-audio_file: "1-SOURCES/Audio/པདྨ་མཁའ་འགྲོའི་རིགས་བྱེད་རྩལ་གྱི་བསང་མཆོད་པདྨའི་དྲྭ་བ་བཞུགས་སོ།/audio/པདྨ་མཁའ་འགྲོའི་རིགས་བྱེད་རྩལ་གྱི་བསང་མཆོད་པདྨའི་དྲྭ་བ་བཞུགས་སོ།.m4a"
+audio_file: "1-SOURCES/Audio/པདྨ་མཁའ་འགྲོའི་རིགས་བྱེད་རྩལ་གྱི་བསང་མཆོད་པདྨའི་དྲྭ་བ་བཞུགས་སོ།/audio/པདྨ་མཁའ་འགྲོའི་རིགས་བྱེད་རྩལ་གྱི་བསང་མཆོད་པདྨའི་དྲཱ་བ་བཞུགས་སོ།།.m4a"
 recording_title:
   bo: ཞལ་འདོན
   en: Recitation
 accompaniment: false
-duration: "00:05:37.80"
-duration_seconds: 337.807
+duration: "00:06:20.16"
+duration_seconds: 380.161
 format: "M4A (AAC)"
 codec: "AAC-LC"
 sample_rate_hz: 48000
 channels: 2
 bit_rate_kbps: 128
-file_size_bytes: 5469173
-sha256: 59f4076ffb2a93f2a9b3ee61b91a33905d89eb0319eb867c8842464745acf950
+file_size_bytes: 6154932
+sha256: b8fe5c93b93d243e25bce4cd3ecb96967dfb7cef36443a462a07c0c442493624
 recording_time: "19:24:15"
 scene: "250124-192415"
 ---
@@ -37,15 +37,15 @@ One recording of the root text [[1-SOURCES/Text/པདྨ་མཁའ་འག�
 
 | Version    | File | Duration | Format |
 | ---------- | ---- | -------- | ------ |
-| Recitation | `པདྨ་མཁའ་འགྲོའི་རིགས་བྱེད་རྩལ་གྱི་བསང་མཆོད་པདྨའི་དྲྭ་བ་བཞུགས་སོ།.m4a` | 5:37.80 | AAC 128 kbps / 48 kHz, stereo |
+| Recitation | `པདྨ་མཁའ་འགྲོའི་རིགས་བྱེད་རྩལ་གྱི་བསང་མཆོད་པདྨའི་དྲཱ་བ་བཞུགས་སོ།།.m4a` | 6:20.16 | AAC 128 kbps / 48 kHz, stereo |
 
 ## Recitation
 
-![[1-SOURCES/Audio/པདྨ་མཁའ་འགྲོའི་རིགས་བྱེད་རྩལ་གྱི་བསང་མཆོད་པདྨའི་དྲྭ་བ་བཞུགས་སོ།/audio/པདྨ་མཁའ་འགྲོའི་རིགས་བྱེད་རྩལ་གྱི་བསང་མཆོད་པདྨའི་དྲྭ་བ་བཞུགས་སོ།.m4a]]
+![[1-SOURCES/Audio/པདྨ་མཁའ་འགྲོའི་རིགས་བྱེད་རྩལ་གྱི་བསང་མཆོད་པདྨའི་དྲྭ་བ་བཞུགས་སོ།/audio/པདྨ་མཁའ་འགྲོའི་རིགས་བྱེད་རྩལ་གྱི་བསང་མཆོད་པདྨའི་དྲཱ་བ་བཞུགས་སོ།།.m4a]]
 
 ## Mapping
 
-Total duration 5:37.80. Start/End to be filled from the audio (mm:ss.s). Section numbers follow the block IDs (`^n`) of the root text.
+Total duration 6:20.16. Start/End to be filled from the audio (mm:ss.s). Section numbers follow the block IDs (`^n`) of the root text.
 
 | #   | Section | Text (first line) | Start | End |
 | --- | ------- | ----------------- | ----- | --- |
