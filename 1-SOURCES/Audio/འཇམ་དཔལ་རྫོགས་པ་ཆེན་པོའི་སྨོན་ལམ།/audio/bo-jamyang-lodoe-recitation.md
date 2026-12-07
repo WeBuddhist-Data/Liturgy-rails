@@ -7,7 +7,7 @@ language: Tibetan
 lang_tag: bo
 artist: Jamyang Lodoe [op:ttTU5oD1uwtnGAjZ09IqN]
 performance_type: recitation
-license: cc-by
+license: public
 root_text: "[[1-SOURCES/Text/འཇམ་དཔལ་རྫོགས་པ་ཆེན་པོའི་སྨོན་ལམ།]]"
 root_text_title: "འཇམ་དཔལ་རྫོགས་པ་ཆེན་པོའི་སྨོན་ལམ།"
 source_description: "Single recording of the recitation of Great Perfection Mañjuśrī by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-02-01 (from the BWF tags embedded in the file)."

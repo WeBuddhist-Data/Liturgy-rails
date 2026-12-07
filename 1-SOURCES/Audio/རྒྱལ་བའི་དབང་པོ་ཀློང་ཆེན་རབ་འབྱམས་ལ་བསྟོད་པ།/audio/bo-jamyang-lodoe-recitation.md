@@ -7,7 +7,7 @@ language: Tibetan
 lang_tag: bo
 artist: Jamyang Lodoe [op:ttTU5oD1uwtnGAjZ09IqN]
 performance_type: recitation
-license: cc-by
+license: public
 root_text: "[[1-SOURCES/Text/རྒྱལ་བའི་དབང་པོ་ཀློང་ཆེན་རབ་འབྱམས་ལ་བསྟོད་པ།]]"
 root_text_title: "རྒྱལ་བའི་དབང་པོ་ཀློང་ཆེན་རབ་འབྱམས་ལ་བསྟོད་པ།"
 source_description: "Single recording of the recitation of A Praise to Longchen Rabjam, Lord of the Victorious Ones by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-02-04 (from the BWF tags embedded in the file)."

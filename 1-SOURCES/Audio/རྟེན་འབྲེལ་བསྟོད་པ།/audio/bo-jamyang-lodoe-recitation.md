@@ -7,7 +7,7 @@ language: Tibetan
 lang_tag: bo
 artist: Jamyang Lodoe [op:ttTU5oD1uwtnGAjZ09IqN]
 performance_type: recitation
-license: cc-by
+license: public
 root_text: "[[1-SOURCES/Text/རྟེན་འབྲེལ་བསྟོད་པ།]]"
 root_text_title: "རྟེན་འབྲེལ་བསྟོད་པ།"
 source_description: "Single recording of the recitation of In Praise of Dependent Origination by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-02-04 (from the BWF tags embedded in the file)."

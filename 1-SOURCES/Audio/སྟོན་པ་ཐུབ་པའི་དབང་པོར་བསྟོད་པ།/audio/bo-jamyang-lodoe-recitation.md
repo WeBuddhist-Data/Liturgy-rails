@@ -7,7 +7,7 @@ language: Tibetan
 lang_tag: bo
 artist: Jamyang Lodoe [op:ttTU5oD1uwtnGAjZ09IqN]
 performance_type: recitation
-license: cc-by
+license: public
 root_text: "[[1-SOURCES/Text/སྟོན་པ་ཐུབ་པའི་དབང་པོར་བསྟོད་པ།]]"
 root_text_title: "སྟོན་པ་ཐུབ་པའི་དབང་པོར་བསྟོད་པ།"
 source_description: "Single recording of the recitation of Praise to the Teacher, the Lord of Sages by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-02-05 (from the BWF tags embedded in the file)."

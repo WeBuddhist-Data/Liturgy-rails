@@ -752,6 +752,9 @@ def _post_text(it, ctx):
     body.pop("commentary_of", None)
     if it.link_field:
         body[it.link_field] = it.root_ids[0]
+    if it.link_field == "translation_of":
+        # The API (2026-11-30) refuses category_id on a translation: it inherits the root's.
+        body.pop("category_id", None)
     out = ctx.client.post("/v2/texts", body)
     it.ids["text_id"] = out["id"]
     return f"text {out['id']}" + _record(it, ctx, text_id=out["id"], note=it.key)

@@ -7,7 +7,7 @@ language: Tibetan
 lang_tag: bo
 artist: Jamyang Lodoe [op:ttTU5oD1uwtnGAjZ09IqN]
 performance_type: recitation
-license: cc-by
+license: public
 root_text: "[[1-SOURCES/Text/འཕགས་པ་སྤྱན་རས་གཟིགས་ཀྱི་མཚན་སྔགས།]]"
 root_text_title: "འཕགས་པ་སྤྱན་རས་གཟིགས་ཀྱི་མཚན་སྔགས།"
 source_description: "Single recording of the recitation of The Name Mantra of Noble Avalokiteshvara by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-02-02 (from the BWF tags embedded in the file)."

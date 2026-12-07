@@ -7,7 +7,7 @@ language: Tibetan
 lang_tag: bo
 artist: Jamyang Lodoe [op:ttTU5oD1uwtnGAjZ09IqN]
 performance_type: recitation
-license: cc-by
+license: public
 root_text: "[[1-SOURCES/Text/དུས་མཁྱེན་གྱི་རྣམ་ཐར་བསྟོད་པ།]]"
 root_text_title: "དུས་མཁྱེན་གྱི་རྣམ་ཐར་བསྟོད་པ།"
 source_description: "Single recording of the recitation of Supplication to the Life of the First Karmapa, Dusum Khyenpa by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-25 (from the BWF tags embedded in the file)."
