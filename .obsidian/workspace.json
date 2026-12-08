@@ -11,10 +11,14 @@
             "id": "ff83386403728006",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "4-SYSTEM/Skills/convert-audio/SKILL.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "SKILL"
             }
           }
         ]
@@ -192,23 +196,25 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "74bd95f2146a1a4c",
+  "active": "ff83386403728006",
   "lastOpenFiles": [
-    "1-SOURCES/Audio/བོད་སྐྱོང་ལྷ་སྲུང་གི་འཕྲིན་བསྐུལ།/audio/བོད་སྐྱོང་ལྷ་སྲུང་གི་འཕྲིན་བསྐུལ།.WAV",
-    "1-SOURCES/Audio/བྱང་ཆུབ་སེམས་དཔའི་ལྟུང་བ་བཤགས་པ།/audio/བྱང་ཆུབ་སེམས་དཔའི་ལྟུང་བ་བཤགས་པ་བཞུགས་སོ། །.WAV",
-    "1-SOURCES/Audio/བཀའ་ཐང་བསྡུས་པ།/audio/བཀའ་ཐང་བསྡུས་པ།.WAV",
-    "4-SYSTEM/Skills/convert-audio/SKILL.md",
+    "1-SOURCES/Audio/བྱང་ཆུབ་སེམས་དཔའི་ལྟུང་བ་བཤགས་པ།/audio/bo-jamyang-lodoe-recitation.md",
+    "1-SOURCES/Audio/བོད་སྐྱོང་ལྷ་སྲུང་གི་འཕྲིན་བསྐུལ།/audio/bo-jamyang-lodoe-recitation.md",
+    "1-SOURCES/Audio/བཀའ་ཐང་བསྡུས་པ།/audio/bo-jamyang-lodoe-recitation.md",
+    "1-SOURCES/Audio/བྱང་ཆུབ་སེམས་དཔའི་ལྟུང་བ་བཤགས་པ།/audio/བྱང་ཆུབ་སེམས་དཔའི་ལྟུང་བ་བཤགས་པ་བཞུགས་སོ། །.m4a",
+    "1-SOURCES/Audio/བྱང་ཆུབ་སེམས་དཔའི་ལྟུང་བ་བཤགས་པ།/audio/བྱང་ཆུབ་སེམས་དཔའི་ལྟུང་བ་བཤགས་པ་བཞུགས་སོ། །.m4a.encoding.m4a.trim.tmp",
+    "1-SOURCES/Audio/བྱང་ཆུབ་སེམས་དཔའི་ལྟུང་བ་བཤགས་པ།/audio/བྱང་ཆུབ་སེམས་དཔའི་ལྟུང་བ་བཤགས་པ་བཞུགས་སོ། །.m4a.encoding.m4a",
+    "1-SOURCES/Audio/བོད་སྐྱོང་ལྷ་སྲུང་གི་འཕྲིན་བསྐུལ།/audio/བོད་སྐྱོང་ལྷ་སྲུང་གི་འཕྲིན་བསྐུལ།.m4a",
+    "1-SOURCES/Audio/བོད་སྐྱོང་ལྷ་སྲུང་གི་འཕྲིན་བསྐུལ།/audio/བོད་སྐྱོང་ལྷ་སྲུང་གི་འཕྲིན་བསྐུལ།.m4a.encoding.m4a.trim.tmp",
+    "1-SOURCES/Audio/བོད་སྐྱོང་ལྷ་སྲུང་གི་འཕྲིན་བསྐུལ།/audio/བོད་སྐྱོང་ལྷ་སྲུང་གི་འཕྲིན་བསྐུལ།.m4a.encoding.m4a",
+    "1-SOURCES/Audio/བཀའ་ཐང་བསྡུས་པ།/audio/བཀའ་ཐང་བསྡུས་པ།.m4a",
+    "1-SOURCES/Audio/བཀའ་ཐང་བསྡུས་པ།/audio/བཀའ་ཐང་བསྡུས་པ།.m4a.encoding.m4a.trim.tmp",
+    "1-SOURCES/Audio/བཀའ་ཐང་བསྡུས་པ།/audio/བཀའ་ཐང་བསྡུས་པ།.m4a.encoding.m4a",
     "1-SOURCES/Audio/དགའ་ལྡན་ལྷ་བརྒྱ་མ་འདོད་གསོལ་སྨོན་ལམ་དང་བཅས་པ།/audio/bo-jamyang-lodoe-recitation.md",
-    "1-SOURCES/Audio/དགའ་ལྡན་ལྷ་བརྒྱ་མ་འདོད་གསོལ་སྨོན་ལམ་དང་བཅས་པ།/audio/དགའ་ལྡན་ལྷ་བརྒྱ་མ་འདོད་གསོལ་སྨོན་ལམ་དང་བཅས་པ།.m4a",
-    "1-SOURCES/Audio/དགའ་ལྡན་ལྷ་བརྒྱ་མ་འདོད་གསོལ་སྨོན་ལམ་དང་བཅས་པ།/audio/དགའ་ལྡན་ལྷ་བརྒྱ་མ་འདོད་གསོལ་སྨོན་ལམ་དང་བཅས་པ།.m4a.encoding.m4a",
+    "1-SOURCES/Audio/བོད་སྐྱོང་ལྷ་སྲུང་གི་འཕྲིན་བསྐུལ།/audio/བོད་སྐྱོང་ལྷ་སྲུང་གི་འཕྲིན་བསྐུལ།.WAV",
+    "4-SYSTEM/Skills/convert-audio/SKILL.md",
     "1-SOURCES/Audio/གསོལ་འདེབས་ལེའུ་བདུན་མ།/Audio/bo-jamyang-lodoe-recitation.md",
-    "1-SOURCES/Audio/དགའ་ལྡན་ལྷ་བརྒྱ་མ་འདོད་གསོལ་སྨོན་ལམ་དང་བཅས་པ།/audio/དགའ་ལྡན་ལྷ་བརྒྱ་མ་འདོད་གསོལ་སྨོན་ལམ་དང་བཅས་པ།.WAV",
-    "1-SOURCES/Audio/གསོལ་འདེབས་ལེའུ་བདུན་མ།/Audio/གསོལ་འདེབས་ལེའུ་བདུན་མ།.m4a.encoding.m4a.trim.tmp",
-    "1-SOURCES/Audio/གསོལ་འདེབས་ལེའུ་བདུན་མ།/Audio/གསོལ་འདེབས་ལེའུ་བདུན་མ།.m4a.encoding.m4a",
-    "1-SOURCES/Audio/གསོལ་འདེབས་ལེའུ་བདུན་མ།/Audio/གསོལ་འདེབས་ལེའུ་བདུན་མ།.m4a",
     "1-SOURCES/Text/ཐོ་གཞུང་/0-INBOX-ཐོ་གཞུང་།.md",
-    "1-SOURCES/Audio/གསོལ་འདེབས་ལེའུ་བདུན་མ།/otr",
-    "1-SOURCES/Audio/གསོལ་འདེབས་ལེའུ་བདུན་མ།/Audio/གསོལ་འདེབས་ལེའུ་བདུན་མ།.WAV",
     "1-SOURCES/Text/འཇམ་དཔལ་རྫོགས་པ་ཆེན་པོའི་སྨོན་ལམ།.md",
     "1-SOURCES/Audio/རྒྱལ་བ་ཡིད་བཞིན་ནོར་བུའི་ཞབས་བརྟན་བཞུགས་སོ། །/audio/bo-jamyang-lodoe-recitation.md",
     "1-SOURCES/Audio/རྣམ་དག་བདེ་ཆེན་ཞིང་གི་སྨོན་ལམ་བཞུགས་སོ། །/audio/bo-jamyang-lodoe-recitation.md",
@@ -228,8 +234,6 @@
     "1-SOURCES/Audio/འཆི་ཁར་ཕན་པའི་གདམས་ངག་ཉམས་ལེན་གྱི་སྙིང་པོ་ཞེས་བྱ་བ་བཞུགས་སོ། །/audio/bo-jamyang-lodoe-recitation.md",
     "1-SOURCES/Audio/མྱུར་མཛད་རྣམ་གསུམ་བཞུགས་སོ། །/audio/bo-jamyang-lodoe-recitation.md",
     "1-SOURCES/Audio/བསྟན་འབར་མ་བཞུགས་སོ། །/audio/bo-jamyang-lodoe-recitation.md",
-    "1-SOURCES/Audio/བསྔོ་བ་དང་སྨོན་ལམ་བསྡུས་པ་བཞུགས་སོ། །/audio/bo-jamyang-lodoe-recitation.md",
-    "1-SOURCES/Audio/བྱིས་པའི་གདོན་ཆེན་བཅོ་ལྔ་ཞི་བར་བྱེད་པའི་གཟུངས་བཞུགས་སོ། །/audio/bo-jamyang-lodoe-recitation.md",
     "Untitled.canvas",
     "Untitled 1.canvas",
     "0-INBOX/Untitled.canvas"
