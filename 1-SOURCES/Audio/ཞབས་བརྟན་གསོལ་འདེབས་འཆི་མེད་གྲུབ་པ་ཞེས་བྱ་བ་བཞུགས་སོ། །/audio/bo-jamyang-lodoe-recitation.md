@@ -1,6 +1,6 @@
 ---
 title:
-  bo: "ཞབས་བརྟན་གསོལ་འདེབས་འཆི་མེད་གྲུབ་པ་ཞེས་བྱ་བ་བཞུགས་སོ། ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  bo: ཞབས་བརྟན་གསོལ་འདེབས་འཆི་མེད་གྲུབ་པ་ཞེས་བྱ་བ་བཞུགས་སོ། ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
   en: "Accomplishing Immortality: A Prayer for Long Life — recitation by Jamyang Lodoe"
 file_type: audio
 language: Tibetan
@@ -8,32 +8,32 @@ lang_tag: bo
 artist: Jamyang Lodoe [op:ttTU5oD1uwtnGAjZ09IqN]
 performance_type: recitation
 license: public
-root_text: "[[1-SOURCES/Text/ཞབས་བརྟན་གསོལ་འདེབས་འཆི་མེད་གྲུབ་པ་ཞེས་བྱ་བ་བཞུགས་སོ།]]"
-root_text_title: "ཞབས་བརྟན་གསོལ་འདེབས་འཆི་མེད་གྲུབ་པ་ཞེས་བྱ་བ་བཞུགས་སོ། །"
+root_text: "[[ཞབས་བརྟན་གསོལ་འདེབས་འཆི་མེད་གྲུབ་པ་ཞེས་བྱ་བ་བཞུགས་སོ། །]]"
+root_text_title: ཞབས་བརྟན་གསོལ་འདེབས་འཆི་མེད་གྲུབ་པ་ཞེས་བྱ་བ་བཞུགས་སོ། །
 source_description: "Single recording of the recitation of Accomplishing Immortality: A Prayer for Long Life by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-29 (from the BWF tags embedded in the file)."
 recording_date: 2024-01-29
 production_software: ZOOM H1essential (field recorder)
-audio_file: "1-SOURCES/Audio/ཞབས་བརྟན་གསོལ་འདེབས་འཆི་མེད་གྲུབ་པ་ཞེས་བྱ་བ་བཞུགས་སོ། །/audio/ཞབས་བརྟན་གསོལ་འདེབས་འཆི་མེད་གྲུབ་པ་ཞེས་བྱ་བ་བཞུགས་སོ། །.m4a"
+audio_file: 1-SOURCES/Audio/ཞབས་བརྟན་གསོལ་འདེབས་འཆི་མེད་གྲུབ་པ་ཞེས་བྱ་བ་བཞུགས་སོ། །/audio/ཞབས་བརྟན་གསོལ་འདེབས་འཆི་མེད་གྲུབ་པ་ཞེས་བྱ་བ་བཞུགས་སོ། །.m4a
 recording_title:
   bo: ཞལ་འདོན
   en: Recitation
 accompaniment: false
-duration: "00:05:40.75"
+duration: 00:05:40.75
 duration_seconds: 340.755
-format: "M4A (AAC)"
-codec: "AAC-LC"
+format: M4A (AAC)
+codec: AAC-LC
 sample_rate_hz: 48000
 channels: 2
 bit_rate_kbps: 128
 file_size_bytes: 5516983
 sha256: dea15eac8dead0d65781094c235c29f6807801bfa813332c93e9b51363013391
-recording_time: "19:49:24"
-scene: "290124-194924"
+recording_time: 19:49:24
+scene: 290124-194924
 ---
 
 # ཞབས་བརྟན་གསོལ་འདེབས་འཆི་མེད་གྲུབ་པ་ཞེས་བྱ་བ་བཞུགས་སོ། ། — Jamyang Lodoe
 
-One recording of the root text [[1-SOURCES/Text/ཞབས་བརྟན་གསོལ་འདེབས་འཆི་མེད་གྲུབ་པ་ཞེས་བྱ་བ་བཞུགས་སོ།|ཞབས་བརྟན་གསོལ་འདེབས་འཆི་མེད་གྲུབ་པ་ཞེས་བྱ་བ་བཞུགས་སོ། །]], recited by **Jamyang Lodoe**. Recorded on a ZOOM H1essential on 2024-01-29 at 19:49:24.
+One recording of the root text [[ཞབས་བརྟན་གསོལ་འདེབས་འཆི་མེད་གྲུབ་པ་ཞེས་བྱ་བ་བཞུགས་སོ། །|ཞབས་བརྟན་གསོལ་འདེབས་འཆི་མེད་གྲུབ་པ་ཞེས་བྱ་བ་བཞུགས་སོ། །]], recited by **Jamyang Lodoe**. Recorded on a ZOOM H1essential on 2024-01-29 at 19:49:24.
 
 | Version    | File | Duration | Format |
 | ---------- | ---- | -------- | ------ |

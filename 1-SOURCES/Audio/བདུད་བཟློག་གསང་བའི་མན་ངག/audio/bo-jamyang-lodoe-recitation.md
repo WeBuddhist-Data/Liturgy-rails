@@ -1,39 +1,39 @@
 ---
 title:
-  bo: "བདུད་བཟློག་གསང་བའི་མན་ངག — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-  en: "The Secret Pith Instruction for Averting Maras — recitation by Jamyang Lodoe"
+  bo: བདུད་བཟློག་གསང་བའི་མན་ངག — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
+  en: The Secret Pith Instruction for Averting Maras — recitation by Jamyang Lodoe
 file_type: audio
 language: Tibetan
 lang_tag: bo
 artist: Jamyang Lodoe [op:ttTU5oD1uwtnGAjZ09IqN]
 performance_type: recitation
 license: public
-root_text: "[[1-SOURCES/Text/བདུད་བཟློག་གསང་བའི་མན་ངག]]"
-root_text_title: "བདུད་བཟློག་གསང་བའི་མན་ངག"
-source_description: "Single recording of the recitation of The Secret Pith Instruction for Averting Maras by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-26 (from the BWF tags embedded in the file)."
+root_text: "[[བདུད་བཟློག་གསང་བའི་མན་ངག །]]"
+root_text_title: བདུད་བཟློག་གསང་བའི་མན་ངག
+source_description: Single recording of the recitation of The Secret Pith Instruction for Averting Maras by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-26 (from the BWF tags embedded in the file).
 recording_date: 2024-01-26
 production_software: ZOOM H1essential (field recorder)
-audio_file: "1-SOURCES/Audio/བདུད་བཟློག་གསང་བའི་མན་ངག/audio/བདུད་བཟློག་གསང་བའི་མན་ངག.m4a"
+audio_file: 1-SOURCES/Audio/བདུད་བཟློག་གསང་བའི་མན་ངག/audio/བདུད་བཟློག་གསང་བའི་མན་ངག.m4a
 recording_title:
   bo: ཞལ་འདོན
   en: Recitation
 accompaniment: false
-duration: "00:01:52.73"
+duration: 00:01:52.73
 duration_seconds: 112.732
-format: "M4A (AAC)"
-codec: "AAC-LC"
+format: M4A (AAC)
+codec: AAC-LC
 sample_rate_hz: 48000
 channels: 2
 bit_rate_kbps: 128
 file_size_bytes: 1825833
 sha256: fbb0584e322ac4d02b600f5000009bed265068ed5395ffe4ad5b6287d71dd998
-recording_time: "19:00:23"
-scene: "260124-190023"
+recording_time: 19:00:23
+scene: 260124-190023
 ---
 
 # བདུད་བཟློག་གསང་བའི་མན་ངག — Jamyang Lodoe
 
-One recording of the root text [[1-SOURCES/Text/བདུད་བཟློག་གསང་བའི་མན་ངག|བདུད་བཟློག་གསང་བའི་མན་ངག]], recited by **Jamyang Lodoe**. Recorded on a ZOOM H1essential on 2024-01-26 at 19:00:23.
+One recording of the root text [[བདུད་བཟློག་གསང་བའི་མན་ངག །|བདུད་བཟློག་གསང་བའི་མན་ངག །]], recited by **Jamyang Lodoe**. Recorded on a ZOOM H1essential on 2024-01-26 at 19:00:23.
 
 | Version    | File | Duration | Format |
 | ---------- | ---- | -------- | ------ |

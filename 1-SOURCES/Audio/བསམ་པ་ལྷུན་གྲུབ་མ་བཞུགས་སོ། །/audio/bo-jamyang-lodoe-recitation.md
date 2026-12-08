@@ -1,39 +1,39 @@
 ---
 title:
-  bo: "བསམ་པ་ལྷུན་གྲུབ་མ་བཞུགས་སོ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-  en: "The Prayer to Guru Rinpoche that Spontaneously Fulfils All Wishes — recitation by Jamyang Lodoe"
+  bo: བསམ་པ་ལྷུན་གྲུབ་མ་བཞུགས་སོ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
+  en: The Prayer to Guru Rinpoche that Spontaneously Fulfils All Wishes — recitation by Jamyang Lodoe
 file_type: audio
 language: Tibetan
 lang_tag: bo
 artist: Jamyang Lodoe [op:ttTU5oD1uwtnGAjZ09IqN]
 performance_type: recitation
-root_text: "[[1-SOURCES/Text/བསམ་པ་ལྷུན་གྲུབ་མ་བཞུགས་སོ།]]"
-root_text_title: "བསམ་པ་ལྷུན་གྲུབ་མ་བཞུགས་སོ།"
-source_description: "Single recording of the recitation of The Prayer to Guru Rinpoche that Spontaneously Fulfils All Wishes by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-02-10 (from the BWF tags embedded in the file)."
+root_text: "[[བསམ་པ་ལྷུན་གྲུབ་མ་བཞུགས་སོ། །]]"
+root_text_title: བསམ་པ་ལྷུན་གྲུབ་མ་བཞུགས་སོ།
+source_description: Single recording of the recitation of The Prayer to Guru Rinpoche that Spontaneously Fulfils All Wishes by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-02-10 (from the BWF tags embedded in the file).
 recording_date: 2024-02-10
 production_software: ZOOM H1essential (field recorder)
-audio_file: "1-SOURCES/Audio/བསམ་པ་ལྷུན་གྲུབ་མ་བཞུགས་སོ། །/audio/བསམ་པ་ལྷུན་གྲུབ་མ་བཞུགས་སོ། །.m4a"
+audio_file: 1-SOURCES/Audio/བསམ་པ་ལྷུན་གྲུབ་མ་བཞུགས་སོ། །/audio/བསམ་པ་ལྷུན་གྲུབ་མ་བཞུགས་སོ། །.m4a
 recording_title:
   bo: ཞལ་འདོན
   en: Recitation
 accompaniment: false
-duration: "00:10:34.63"
+duration: 00:10:34.63
 duration_seconds: 634.631
-format: "M4A (AAC)"
-codec: "AAC-LC"
+format: M4A (AAC)
+codec: AAC-LC
 sample_rate_hz: 48000
 channels: 2
 bit_rate_kbps: 128
 file_size_bytes: 10274204
 sha256: bf748898d1c666e6794add7f3c30874d59742da3b5841ef77acb3ca26fa09312
-recording_time: "18:26:55"
-scene: "100224-182655"
+recording_time: 18:26:55
+scene: 100224-182655
 license: public
 ---
 
 # བསམ་པ་ལྷུན་གྲུབ་མ་བཞུགས་སོ། — Jamyang Lodoe
 
-One recording of the root text [[1-SOURCES/Text/བསམ་པ་ལྷུན་གྲུབ་མ་བཞུགས་སོ།|བསམ་པ་ལྷུན་གྲུབ་མ་བཞུགས་སོ།]], recited by **Jamyang Lodoe**. Recorded on a ZOOM H1essential on 2024-02-10 at 18:26:55.
+One recording of the root text [[བསམ་པ་ལྷུན་གྲུབ་མ་བཞུགས་སོ། །|བསམ་པ་ལྷུན་གྲུབ་མ་བཞུགས་སོ། །]], recited by **Jamyang Lodoe**. Recorded on a ZOOM H1essential on 2024-02-10 at 18:26:55.
 
 | Version    | File | Duration | Format |
 | ---------- | ---- | -------- | ------ |
