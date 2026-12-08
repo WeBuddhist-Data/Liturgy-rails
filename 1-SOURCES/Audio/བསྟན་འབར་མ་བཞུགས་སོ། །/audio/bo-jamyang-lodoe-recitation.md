@@ -8,12 +8,12 @@ lang_tag: bo
 artist: Jamyang Lodoe [op:ttTU5oD1uwtnGAjZ09IqN]
 performance_type: recitation
 license: public
-root_text: "[[1-SOURCES/Text/བསྟན་འབར་མ་བཞུགས་སོ།]]"
+root_text: "[[1-SOURCES/Text/བསྟན་འབར་མ་བཞུགས་སོ། །]]"
 root_text_title: "བསྟན་འབར་མ་བཞུགས་སོ།"
 source_description: "Single recording of the recitation of Prayer for the Future of the Dharma by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-01-27 (from the BWF tags embedded in the file)."
 recording_date: 2024-01-27
 production_software: ZOOM H1essential (field recorder)
-audio_file: "1-SOURCES/Audio/བསྟན་འབར་མ་བཞུགས་སོ།/audio/བསྟན་འབར་མ་བཞུགས་སོ།.m4a"
+audio_file: "1-SOURCES/Audio/བསྟན་འབར་མ་བཞུགས་སོ། །/audio/བསྟན་འབར་མ་བཞུགས་སོ། །.m4a"
 recording_title:
   bo: ཞལ་འདོན
   en: Recitation
@@ -33,15 +33,15 @@ scene: "270124-191739"
 
 # བསྟན་འབར་མ་བཞུགས་སོ། — Jamyang Lodoe
 
-One recording of the root text [[1-SOURCES/Text/བསྟན་འབར་མ་བཞུགས་སོ།|བསྟན་འབར་མ་བཞུགས་སོ།]], recited by **Jamyang Lodoe**. Recorded on a ZOOM H1essential on 2024-01-27 at 19:17:39.
+One recording of the root text [[1-SOURCES/Text/བསྟན་འབར་མ་བཞུགས་སོ། །|བསྟན་འབར་མ་བཞུགས་སོ།]], recited by **Jamyang Lodoe**. Recorded on a ZOOM H1essential on 2024-01-27 at 19:17:39.
 
 | Version    | File | Duration | Format |
 | ---------- | ---- | -------- | ------ |
-| Recitation | `བསྟན་འབར་མ་བཞུགས་སོ།.m4a` | 7:38.50 | AAC 128 kbps / 48 kHz, stereo |
+| Recitation | `བསྟན་འབར་མ་བཞུགས་སོ། །.m4a` | 7:38.50 | AAC 128 kbps / 48 kHz, stereo |
 
 ## Recitation
 
-![[1-SOURCES/Audio/བསྟན་འབར་མ་བཞུགས་སོ།/audio/བསྟན་འབར་མ་བཞུགས་སོ།.m4a]]
+![[1-SOURCES/Audio/བསྟན་འབར་མ་བཞུགས་སོ། །/audio/བསྟན་འབར་མ་བཞུགས་སོ། །.m4a]]
 
 ## Mapping
 

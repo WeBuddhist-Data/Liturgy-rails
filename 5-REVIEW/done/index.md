@@ -43,7 +43,7 @@ All seven languages present, uploaded, and aligned. Click a title to open its fo
 | 37 | [བདེན་ཚིག་སྨོན་ལམ།](<བདེན་ཚིག་སྨོན་ལམ།/>) | The Prayer of the Words of Truth |
 | 38 | [བསམ་པ་ལྷུན་གྲུབ་མ་བཞུགས་སོ།](<བསམ་པ་ལྷུན་གྲུབ་མ་བཞུགས་སོ།/>) | The Prayer to Guru Rinpoche that Spontaneously Fulfils All Wishes |
 | 39 | [བསྔོ་བ་དང་སྨོན་ལམ་བསྡུས་པ་བཞུགས་སོ།](<བསྔོ་བ་དང་སྨོན་ལམ་བསྡུས་པ་བཞུགས་སོ།/>) | A Concise Dedication and Aspiration |
-| 40 | [བསྟན་འབར་མ་བཞུགས་སོ།](<བསྟན་འབར་མ་བཞུགས་སོ།/>) | Prayer for the Future of the Dharma |
+| 40 | [བསྟན་འབར་མ་བཞུགས་སོ། །](<བསྟན་འབར་མ་བཞུགས་སོ། །/>) | Prayer for the Future of the Dharma |
 | 41 | [བོད་ཡུལ་བདེ་བའི་སྨོན་ལམ།](<བོད་ཡུལ་བདེ་བའི་སྨོན་ལམ།/>) | Prayer for Peace and Stability in Tibet |
 | 42 | [བོད་སྐྱོང་ལྷ་སྲུང་གི་འཕྲིན་བསྐུལ།](<བོད་སྐྱོང་ལྷ་སྲུང་གི་འཕྲིན་བསྐུལ།/>) | Exhorting the Protectors of Tibet |
 | 43 | [བྱང་ཆུབ་སེམས་དཔའི་ལྟུང་བ་བཤགས་པ།](<བྱང་ཆུབ་སེམས་དཔའི་ལྟུང་བ་བཤགས་པ།/>) | The Bodhisattva's Confession of Downfalls |

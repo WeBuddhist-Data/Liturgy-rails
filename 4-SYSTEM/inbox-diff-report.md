@@ -142,7 +142,7 @@ Backend-work codes: **M** `PATCH /v2/texts` for metadata · **M!** edition metad
 | 67 | དམིགས་བརྩེ་མ། | rebuild | title repeated as first body line | 1/2 | R+A6 | unchanged | 2/2 | — |
 | 68 | བདེན་ཚིག་སྨོན་ལམ། | rebuild | title repeated as first body line | 1/10 | R+A6 | unchanged | 10/10 | — |
 | 69 | བསམ་པ་ལྷུན་གྲུབ་མ་བཞུགས་སོ། | rebuild | title repeated as first body line | 1/19 | R+A6 | unchanged | 19/19 | — |
-| 70 | བསྟན་འབར་མ་བཞུགས་སོ། | rebuild | title repeated as first body line | 1/20 | R+A6 | unchanged | 20/20 | — |
+| 70 | བསྟན་འབར་མ་བཞུགས་སོ། ། | rebuild | title repeated as first body line | 1/20 | R+A6 | unchanged | 20/20 | — |
 | 71 | བྱམས་པའི་སྨོན་ལམ། | rebuild | title repeated as first body line | 1/28 | R+A6 | unchanged | 28/28 | — |
 | 72 | མཎྜལ། | rebuild | title repeated as first body line | 1/8 | R+A6 | unchanged | 8/8 | — |
 | 73 | མར་མེའི་སྨོན་ལམ། | rebuild | title repeated as first body line | 1/4 | R+A6 | unchanged | 4/4 | — |
