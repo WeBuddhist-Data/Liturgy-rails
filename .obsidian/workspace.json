@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "6bbd81d7c01a3772",
+        "id": "1f270dfdcd0d1e1f",
         "type": "tabs",
         "children": [
           {
-            "id": "ff83386403728006",
+            "id": "bc89042c487b0f51",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "4-SYSTEM/Skills/convert-audio/SKILL.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "SKILL"
+              "title": "New tab"
             }
           }
         ]
@@ -196,7 +192,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "ff83386403728006",
+  "active": "3ec047b4d4b36409",
   "lastOpenFiles": [
     "1-SOURCES/Audio/བྱང་ཆུབ་སེམས་དཔའི་ལྟུང་བ་བཤགས་པ།/audio/bo-jamyang-lodoe-recitation.md",
     "1-SOURCES/Audio/བོད་སྐྱོང་ལྷ་སྲུང་གི་འཕྲིན་བསྐུལ།/audio/bo-jamyang-lodoe-recitation.md",
