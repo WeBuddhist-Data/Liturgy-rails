@@ -70,5 +70,5 @@ separate decision from the text mapping.
 | `content-near-identical` | 69 | ≥0.95 — whitespace/spelling level |
 | `content-variant` | 2 | 0.80–0.95 — same work, minor textual differences |
 
-The 2 variants (`content_divergent: true`) are `བསྟན་འབར་མ་བཞུགས་སོ།` (0.91) and
+The 2 variants (`content_divergent: true`) are `བསྟན་འབར་མ་བཞུགས་སོ། །` (0.91) and
 `སངས་རྒྱས་ཆོས་ཚོགས་མ།` (0.94). Both are the same work; worth a glance before cutover.

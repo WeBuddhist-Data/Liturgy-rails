@@ -1,39 +1,39 @@
 ---
 title:
-  bo: "ཡོན་ཏན་གཞིར་གྱུར་མ་བཞུགས་སོ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-  en: "The Foundation of All Good Qualities — recitation by Jamyang Lodoe"
+  bo: ཡོན་ཏན་གཞིར་གྱུར་མ་བཞུགས་སོ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
+  en: The Foundation of All Good Qualities — recitation by Jamyang Lodoe
 file_type: audio
 language: Tibetan
 lang_tag: bo
 artist: Jamyang Lodoe [op:ttTU5oD1uwtnGAjZ09IqN]
 performance_type: recitation
-root_text: "[[1-SOURCES/Text/ཡོན་ཏན་གཞིར་གྱུར་མ་བཞུགས་སོ།]]"
-root_text_title: "ཡོན་ཏན་གཞིར་གྱུར་མ་བཞུགས་སོ།"
-source_description: "Single recording of the recitation of The Foundation of All Good Qualities by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-02-03 (from the BWF tags embedded in the file)."
+root_text: "[[ཡོན་ཏན་གཞིར་གྱུར་མ་བཞུགས་སོ། །]]"
+root_text_title: ཡོན་ཏན་གཞིར་གྱུར་མ་བཞུགས་སོ།
+source_description: Single recording of the recitation of The Foundation of All Good Qualities by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-02-03 (from the BWF tags embedded in the file).
 recording_date: 2024-02-03
 production_software: ZOOM H1essential (field recorder)
-audio_file: "1-SOURCES/Audio/ཡོན་ཏན་གཞིར་གྱུར་མ་བཞུགས་སོ། །/audio/ཡོན་ཏན་གཞིར་གྱུར་མ་བཞུགས་སོ། །.m4a"
+audio_file: 1-SOURCES/Audio/ཡོན་ཏན་གཞིར་གྱུར་མ་བཞུགས་སོ། །/audio/ཡོན་ཏན་གཞིར་གྱུར་མ་བཞུགས་སོ། །.m4a
 recording_title:
   bo: ཞལ་འདོན
   en: Recitation
 accompaniment: false
-duration: "00:05:57.96"
+duration: 00:05:57.96
 duration_seconds: 357.963
-format: "M4A (AAC)"
-codec: "AAC-LC"
+format: M4A (AAC)
+codec: AAC-LC
 sample_rate_hz: 48000
 channels: 2
 bit_rate_kbps: 128
 file_size_bytes: 5795650
 sha256: 1fe428447f5f68fd054c105e06558ef40f1b41c00e1f576ed36bbabf97f89140
-recording_time: "17:49:59"
-scene: "030224-174959"
+recording_time: 17:49:59
+scene: 030224-174959
 license: public
 ---
 
 # ཡོན་ཏན་གཞིར་གྱུར་མ་བཞུགས་སོ། — Jamyang Lodoe
 
-One recording of the root text [[1-SOURCES/Text/ཡོན་ཏན་གཞིར་གྱུར་མ་བཞུགས་སོ།|ཡོན་ཏན་གཞིར་གྱུར་མ་བཞུགས་སོ།]], recited by **Jamyang Lodoe**. Recorded on a ZOOM H1essential on 2024-02-03 at 17:49:59.
+One recording of the root text [[ཡོན་ཏན་གཞིར་གྱུར་མ་བཞུགས་སོ། །|ཡོན་ཏན་གཞིར་གྱུར་མ་བཞུགས་སོ། །]], recited by **Jamyang Lodoe**. Recorded on a ZOOM H1essential on 2024-02-03 at 17:49:59.
 
 | Version    | File | Duration | Format |
 | ---------- | ---- | -------- | ------ |

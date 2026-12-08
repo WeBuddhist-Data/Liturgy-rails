@@ -1,38 +1,38 @@
 ---
 title:
-  bo: "དཔལ་༧རྒྱལ་དབང་འབྲུག་པ་བཅུ་གཉིས་པའི་ཞབས་བརྟན་བཞུགས་སོ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
+  bo: དཔལ་༧རྒྱལ་དབང་འབྲུག་པ་བཅུ་གཉིས་པའི་ཞབས་བརྟན་བཞུགས་སོ། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
 file_type: audio
 language: Tibetan
 lang_tag: bo
 artist: Jamyang Lodoe [op:ttTU5oD1uwtnGAjZ09IqN]
 performance_type: recitation
-root_text: "[[1-SOURCES/Text/དཔལ་རྒྱལ་དབང་འབྲུག་པ་བཅུ་གཉིས་པའི་ཞབས་བརྟན་བཞུགས་སོ།]]"
-root_text_title: "དཔལ་༧རྒྱལ་དབང་འབྲུག་པ་བཅུ་གཉིས་པའི་ཞབས་བརྟན་བཞུགས་སོ།"
-source_description: "Single recording of the recitation of དཔལ་༧རྒྱལ་དབང་འབྲུག་པ་བཅུ་གཉིས་པའི་ཞབས་བརྟན་བཞུགས་སོ། by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-02-10 (from the BWF tags embedded in the file)."
+root_text: "[[དཔལ་རྒྱལ་དབང་འབྲུག་པ་བཅུ་གཉིས་པའི་ཞབས་བརྟན་བཞུགས་སོ། །]]"
+root_text_title: དཔལ་༧རྒྱལ་དབང་འབྲུག་པ་བཅུ་གཉིས་པའི་ཞབས་བརྟན་བཞུགས་སོ།
+source_description: Single recording of the recitation of དཔལ་༧རྒྱལ་དབང་འབྲུག་པ་བཅུ་གཉིས་པའི་ཞབས་བརྟན་བཞུགས་སོ། by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-02-10 (from the BWF tags embedded in the file).
 recording_date: 2024-02-10
 production_software: ZOOM H1essential (field recorder)
-audio_file: "1-SOURCES/Audio/དཔལ་རྒྱལ་དབང་འབྲུག་པ་བཅུ་གཉིས་པའི་ཞབས་བརྟན་བཞུགས་སོ། །/audio/དཔལ་རྒྱལ་དབང་འབྲུག་པ་བཅུ་གཉིས་པའི་ཞབས་བརྟན་བཞུགས་སོ། །.m4a"
+audio_file: 1-SOURCES/Audio/དཔལ་རྒྱལ་དབང་འབྲུག་པ་བཅུ་གཉིས་པའི་ཞབས་བརྟན་བཞུགས་སོ། །/audio/དཔལ་རྒྱལ་དབང་འབྲུག་པ་བཅུ་གཉིས་པའི་ཞབས་བརྟན་བཞུགས་སོ། །.m4a
 recording_title:
   bo: ཞལ་འདོན
   en: Recitation
 accompaniment: false
-duration: "00:00:49.62"
+duration: 00:00:49.62
 duration_seconds: 49.625
-format: "M4A (AAC)"
-codec: "AAC-LC"
+format: M4A (AAC)
+codec: AAC-LC
 sample_rate_hz: 48000
 channels: 2
 bit_rate_kbps: 128
 file_size_bytes: 804386
 sha256: 00871b1f852ead094c0117c69e70594ad22741917fb8f688ef7003bd9ccf8009
-recording_time: "18:23:24"
-scene: "100224-182324"
+recording_time: 18:23:24
+scene: 100224-182324
 license: public
 ---
 
 # དཔལ་༧རྒྱལ་དབང་འབྲུག་པ་བཅུ་གཉིས་པའི་ཞབས་བརྟན་བཞུགས་སོ། — Jamyang Lodoe
 
-One recording of the root text [[1-SOURCES/Text/དཔལ་རྒྱལ་དབང་འབྲུག་པ་བཅུ་གཉིས་པའི་ཞབས་བརྟན་བཞུགས་སོ།|དཔལ་༧རྒྱལ་དབང་འབྲུག་པ་བཅུ་གཉིས་པའི་ཞབས་བརྟན་བཞུགས་སོ།]], recited by **Jamyang Lodoe**. Recorded on a ZOOM H1essential on 2024-02-10 at 18:23:24.
+One recording of the root text [[དཔལ་རྒྱལ་དབང་འབྲུག་པ་བཅུ་གཉིས་པའི་ཞབས་བརྟན་བཞུགས་སོ། །|དཔལ་༧རྒྱལ་དབང་འབྲུག་པ་བཅུ་གཉིས་པའི་ཞབས་བརྟན་བཞུགས་སོ།]], recited by **Jamyang Lodoe**. Recorded on a ZOOM H1essential on 2024-02-10 at 18:23:24.
 
 | Version    | File | Duration | Format |
 | ---------- | ---- | -------- | ------ |
