@@ -11,10 +11,14 @@
             "id": "3e7fdf622685e65e",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "0-INBOX/Text 1/སྐྱབས་མགོན་བདག་ཁྲི་རྡོ་རྗེ་འཆང་ཆེན་པོ་ཕུན་ཚོགས་ཕོ་བྲང་པའི་ཞབས་བརྟན་གསོལ་འདེབས།.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "སྐྱབས་མགོན་བདག་ཁྲི་རྡོ་རྗེ་འཆང་ཆེན་པོ་ཕུན་ཚོགས་ཕོ་བྲང་པའི་ཞབས་བརྟན་གསོལ་འདེབས།"
             }
           }
         ]
@@ -195,8 +199,18 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9c7ec04c4e7073cc",
+  "active": "3e7fdf622685e65e",
   "lastOpenFiles": [
+    "0-INBOX/Text 1/ཇོ་དར་རབ་གནས།.md",
+    "0-INBOX/Text 1/ཀླུ་བསངས་ནོར་བུ་དགོས་འདོད་ཀུན་འབྱུང་།.md",
+    "1-SOURCES-2/text/གཡང་འགུགས་ལྷ་རྫས་ལྕགས་ཀྱུ།.md",
+    "Untitled 2.base",
+    "Untitled 1.canvas",
+    "Untitled 1.base",
+    "Untitled.canvas",
+    "Untitled.base",
+    "1-SOURCES-2/text/ཀུན་མཁྱེན་ངག་གི་དབང་པོ་ལ་བསྟོད་པ་བྱིན་རླབས་ཆར་སྤྲིན།.md",
+    "1-SOURCES-2/text/ཀློང་ཆེན་རབ་འབྱམས་ལ་བསྟོད་པ།.md",
     "5-REVIEW/done/བསྟན་འབར་མ་བཞུགས་སོ། །/བསྟན་འབར་མ་བཞུགས་སོ། །-zh.md",
     "5-REVIEW/done/བསྟན་འབར་མ་བཞུགས་སོ། །/བསྟན་འབར་མ་བཞུགས་སོ། །-vi.md",
     "5-REVIEW/done/བསྟན་འབར་མ་བཞུགས་སོ། །/བསྟན་འབར་མ་བཞུགས་སོ། །-ne.md",
@@ -220,20 +234,10 @@
     "1-SOURCES/Text/ཚེ་རབས་རྗེས་འཛིན་བཞུགས་སོ། །.md",
     "1-SOURCES/Text/མྱུར་མཛད་རྣམ་གསུམ་བཞུགས་སོ། །.md",
     "1-SOURCES/Text/མར་མེ་སྨོན་ལམ་གྱི་དབུ་ཕྱོགས་བྷི་ཧ་ར།.md",
-    "1-SOURCES/Text/བླ་མ་རྒྱང་འབོད་མོས་གུས་སྙིང་གི་གཟེར་འདེབས་བཞུགས་སོ། །.md",
-    "1-SOURCES/Text/བྱིས་པའི་འབུམ་ཆུང་བཞུགས་སོ། །.md",
     "1-SOURCES/Audio/ཨོ་རྒྱན་རིན་པོ་ཆེའི་ཞལ་ཆེམས་གསོལ་འདེབས་བཞུགས༔/audio/ཨོ་རྒྱན་རིན་པོ་ཆེའི་ཞལ་ཆེམས་གསོལ་འདེབས་བཞུགས།.m4a",
-    "1-SOURCES/Audio/ཨོ་རྒྱན་རིན་པོ་ཆེའི་ཞལ་ཆེམས་གསོལ་འདེབས་བཞུགས༔/audio/bo-jamyang-lodoe-recitation.md",
     "1-SOURCES/Audio/ཨོ་རྒྱན་རིན་པོ་ཆེའི་ཞལ་ཆེམས་གསོལ་འདེབས་བཞུགས༔/audio",
     "1-SOURCES/Audio/ཨོ་རྒྱན་རིན་པོ་ཆེའི་ཞལ་ཆེམས་གསོལ་འདེབས་བཞུགས༔",
-    "1-SOURCES/Audio/སྤྱོད་འཇུག་སྨོན་ལམ་བཞུགས་སོ། །/audio/bo-jamyang-lodoe-recitation.md",
     "1-SOURCES/Audio/སྤྱོད་འཇུག་སྨོན་ལམ་བཞུགས་སོ། །/audio/སྤྱོད་འཇུག་སྨོན་ལམ་བཞུགས་སོ། །.m4a",
-    "1-SOURCES/Audio/སྤྱོད་འཇུག་སྨོན་ལམ་བཞུགས་སོ། །/audio",
-    "1-SOURCES/Audio/སྤྱོད་འཇུག་སྨོན་ལམ་བཞུགས་སོ། །",
-    "1-SOURCES/Audio/ལམ་རིམ་སྨོན་ལམ་བཞུགས་སོ། །/audio/ལམ་རིམ་སྨོན་ལམ་བཞུགས་སོ། །.m4a",
-    "1-SOURCES/Audio/ལམ་རིམ་སྨོན་ལམ་བཞུགས་སོ། །/audio/bo-jamyang-lodoe-recitation.md",
-    "1-SOURCES/Audio/ལམ་རིམ་སྨོན་ལམ་བཞུགས་སོ། །/audio",
-    "Untitled 1.canvas",
-    "Untitled.canvas"
+    "1-SOURCES/Audio/སྤྱོད་འཇུག་སྨོན་ལམ་བཞུགས་སོ། །/audio"
   ]
 }
