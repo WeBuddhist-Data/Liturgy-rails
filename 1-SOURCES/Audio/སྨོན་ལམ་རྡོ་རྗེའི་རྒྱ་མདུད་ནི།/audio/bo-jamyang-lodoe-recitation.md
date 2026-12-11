@@ -1,39 +1,39 @@
 ---
 title:
-  bo: "སྨོན་ལམ་རྡོ་རྗེའི་རྒྱ་མདུད་ནི། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།"
-  en: "The Secret Vajra Knot — recitation by Jamyang Lodoe"
+  bo: སྨོན་ལམ་རྡོ་རྗེའི་རྒྱ་མདུད་ནི། — སྐྱོར་མཁན་འཇམ་དབྱངས་བློ་གྲོས།
+  en: The Secret Vajra Knot — recitation by Jamyang Lodoe
 file_type: audio
 language: Tibetan
 lang_tag: bo
 artist: Jamyang Lodoe [op:ttTU5oD1uwtnGAjZ09IqN]
 performance_type: recitation
 license: public
-root_text: "[[1-SOURCES/Text/སྨོན་ལམ་རྡོ་རྗེའི་རྒྱ་མདུད་ནི།]]"
-root_text_title: "སྨོན་ལམ་རྡོ་རྗེའི་རྒྱ་མདུད་ནི།"
-source_description: "Single recording of the recitation of The Secret Vajra Knot by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-02-08 (from the BWF tags embedded in the file)."
+root_text: "[[སྨོན་ལམ་རྡོ་རྗེའི་རྒྱ་མདུད།]]"
+root_text_title: སྨོན་ལམ་རྡོ་རྗེའི་རྒྱ་མདུད་ནི།
+source_description: Single recording of the recitation of The Secret Vajra Knot by Jamyang Lodoe. Recorded on a ZOOM H1essential on 2024-02-08 (from the BWF tags embedded in the file).
 recording_date: 2024-02-08
 production_software: ZOOM H1essential (field recorder)
-audio_file: "1-SOURCES/Audio/སྨོན་ལམ་རྡོ་རྗེའི་རྒྱ་མདུད་ནི།/audio/སྨོལ་ལམ་རྡོ་རྗེའི་རྒྱ་མདུད་ནི།.m4a"
+audio_file: 1-SOURCES/Audio/སྨོན་ལམ་རྡོ་རྗེའི་རྒྱ་མདུད་ནི།/audio/སྨོལ་ལམ་རྡོ་རྗེའི་རྒྱ་མདུད་ནི།.m4a
 recording_title:
   bo: ཞལ་འདོན
   en: Recitation
 accompaniment: false
-duration: "00:04:16.43"
+duration: 00:04:16.43
 duration_seconds: 256.437
-format: "M4A (AAC)"
-codec: "AAC-LC"
+format: M4A (AAC)
+codec: AAC-LC
 sample_rate_hz: 48000
 channels: 2
 bit_rate_kbps: 128
 file_size_bytes: 4152246
 sha256: 284569247d5dff08c02bc4ab35abcf578fe3d5e5786f1bd2f6d042e52ea0bfcb
-recording_time: "17:05:08"
-scene: "080224-170508"
+recording_time: 17:05:08
+scene: 080224-170508
 ---
 
 # སྨོན་ལམ་རྡོ་རྗེའི་རྒྱ་མདུད་ནི། — Jamyang Lodoe
 
-One recording of the root text [[1-SOURCES/Text/སྨོན་ལམ་རྡོ་རྗེའི་རྒྱ་མདུད་ནི།|སྨོན་ལམ་རྡོ་རྗེའི་རྒྱ་མདུད་ནི།]], recited by **Jamyang Lodoe**. Recorded on a ZOOM H1essential on 2024-02-08 at 17:05:08.
+One recording of the root text [[སྨོན་ལམ་རྡོ་རྗེའི་རྒྱ་མདུད།|སྨོན་ལམ་རྡོ་རྗེའི་རྒྱ་མདུད།]], recited by **Jamyang Lodoe**. Recorded on a ZOOM H1essential on 2024-02-08 at 17:05:08.
 
 | Version    | File | Duration | Format |
 | ---------- | ---- | -------- | ------ |
