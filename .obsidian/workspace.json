@@ -1,24 +1,40 @@
 {
   "main": {
-    "id": "8badb52c61ee049e",
+    "id": "8731f50e6b65d38d",
     "type": "split",
     "children": [
       {
+<<<<<<< HEAD
         "id": "2f25b7608fae95ed",
         "type": "tabs",
         "children": [
           {
             "id": "39cb87d6926ceae2",
+=======
+        "id": "00a7ebddaa91126e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e4b9cb859ee9ad47",
+>>>>>>> origin/main
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
+<<<<<<< HEAD
                 "file": "1-SOURCES/Text/རྒྱལ་བ་ཡིད་བཞིན་ནོར་བུའི་ཞབས་བརྟན་བཞུགས་སོ། །.md",
+=======
+                "file": "1-SOURCES-2/text/གུ་རུའི་ཐུགས་དམ་གནད་བསྐུལ།.md",
+>>>>>>> origin/main
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
+<<<<<<< HEAD
               "title": "རྒྱལ་བ་ཡིད་བཞིན་ནོར་བུའི་ཞབས་བརྟན་བཞུགས་སོ། །"
+=======
+              "title": "གུ་རུའི་ཐུགས་དམ་གནད་བསྐུལ།"
+>>>>>>> origin/main
             }
           }
         ]
@@ -27,15 +43,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "4135415961ce7682",
+    "id": "9cfb8664dcfc0665",
     "type": "split",
     "children": [
       {
-        "id": "9bdfe33fe7a06bf6",
+        "id": "dc81ad75c085fb9b",
         "type": "tabs",
         "children": [
           {
-            "id": "74bd95f2146a1a4c",
+            "id": "488299151844193a",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -50,7 +66,7 @@
             }
           },
           {
-            "id": "94f1f594a4cf715e",
+            "id": "8cc206db8c68c17f",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -67,7 +83,7 @@
             }
           },
           {
-            "id": "6b21396d10b7293a",
+            "id": "df4157bf8fef2569",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -83,26 +99,27 @@
       }
     ],
     "direction": "horizontal",
-    "width": 519.9000244140625
+    "width": 266.8333435058594
   },
   "right": {
-    "id": "a62d1a29f3f6d9a4",
+    "id": "6c2bdf9647969745",
     "type": "split",
     "children": [
       {
-        "id": "c27306e33aca28d0",
+        "id": "f5197493b1fc2fb2",
         "type": "tabs",
         "children": [
           {
-            "id": "6252f7a1135ed5ce",
+            "id": "6e04a9bd1a18fcd6",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "collapseAll": false,
+                "file": "1-SOURCES-2/text/གསང་ཆེན་རྒྱུད་སྡེའི་སྨོན་ལམ།.md",
+                "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
-                "showSearch": false,
+                "showSearch": true,
                 "searchQuery": "",
                 "backlinkCollapsed": false,
                 "unlinkedCollapsed": true
@@ -112,11 +129,12 @@
             }
           },
           {
-            "id": "eabf11469c848b75",
+            "id": "ff24c2a71f95ccc2",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "1-SOURCES-2/text/གཙུག་གཏོར་རྣམ་པར་རྒྱལ་མ་ལ་བསྟོད་པ།.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -125,7 +143,7 @@
             }
           },
           {
-            "id": "62c896af34b87a73",
+            "id": "0187d7405c596ddd",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -140,7 +158,7 @@
             }
           },
           {
-            "id": "33fec75319841ca5",
+            "id": "0526686ab366d8a1",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -154,11 +172,12 @@
             }
           },
           {
-            "id": "b965739712aa6c6c",
+            "id": "2b3932111fddf856",
             "type": "leaf",
             "state": {
               "type": "outline",
               "state": {
+                "file": "1-SOURCES-2/text/གཙུག་གཏོར་རྣམ་པར་རྒྱལ་མ་ལ་བསྟོད་པ།.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -168,7 +187,7 @@
             }
           },
           {
-            "id": "3ec047b4d4b36409",
+            "id": "160eb32b7eefddb9",
             "type": "leaf",
             "state": {
               "type": "git-view",
@@ -182,7 +201,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -196,6 +215,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
+<<<<<<< HEAD
   "active": "39cb87d6926ceae2",
   "lastOpenFiles": [
     "1-SOURCES-2/text/རྒྱལ་བ་ཡིད་བཞིན་ནོར་བུའི་ཞབས་བརྟན།.md",
@@ -234,8 +254,38 @@
     "1-SOURCES-2/audio",
     "1-SOURCES-2/New folder (2)",
     "1-SOURCES-2/New folder",
+=======
+  "active": "e4b9cb859ee9ad47",
+  "lastOpenFiles": [
+    "1-SOURCES-2/text/གུ་རུ་ཆོས་དབང་གི་ཟབ་གཏེར་ལས་བྱོན་པའི་མ་ནིང་རྒྱུན་གཏོར།.md",
+    "1-SOURCES-2/text/གསོལ་འདེབས་རྡོ་རྗེ་འཆང་ཐུང་མ།.md",
+    "1-SOURCES-2/text/གསོལ་འདེབས་མཚང་འདོན་མ།.md",
+    "1-SOURCES-2/text/གསོལ་འདེབས་དུས་གསུམ་སངས་རྒྱས་མ།.md",
+    "1-SOURCES-2/text/གསོལ་འདེབས་དད་པའི་འཁྲི་ཤིང་།.md",
+    "1-SOURCES-2/text/གསོལ་འདེབས་དངོས་གྲུབ་ཀུན་འབྱུང་།.md",
+    "1-SOURCES-2/text/གསེར་སྐྱེམས་སྡེ་བརྒྱད་ཆ་སྙོམས།.md",
+    "1-SOURCES-2/text/གསུར་མཆོད་མདོར་བསྡུས།.md",
+    "1-SOURCES-2/text/གསུར་མཆོད་ཉེར་མཁོ་སྤྱི་དང་དམིགས་བསལ་བ་ལེ་ཚན་གྱི་སྐོར།.md",
+    "1-SOURCES-2/text/གསུར་བསྔོ་ཡེ་ཤེས་སྤྲིན་ཕུང་།.md",
+    "1-SOURCES-2/text/གསུང་ངག་རིན་པོ་ཆེའི་ལམ་རིམ་རྒྱུད་ལ་སྐྱེ་བའི་སྨོན་ལམ།.md",
+    "1-SOURCES-2/text/གསུང་ངག་རིན་པོ་ཆེ་ལམ་འབྲས་བུ་དང་བཅས་པའི་བླ་མ་བརྒྱུད་པ་ལ་གསོལ་བ་འདེབས་པ།.md",
+    "1-SOURCES-2/text/གསང་བ་སྔགས་ཀྱི་སྨོན་ལམ་འདོད་འཇོའི་དགའ་སྟོན།.md",
+    "1-SOURCES-2/text/ཀློང་ཆེན་སྙིང་གི་ཐིག་ལེ་ལསཿ གཟའ་རྒོད་སྲོག་གི་སྤུ་གྲི།.md",
+    "1-SOURCES-2/text/གསང་ཆེན་རྒྱུད་སྡེའི་སྨོན་ལམ།.md",
+    "1-SOURCES-2/text/གྲུབ་པའི་དབང་ཕྱུག་བརྩོན་འགྲུས་བཟང་པོ་ལ་ཁྱུང་པོའི་གསེར་ཆོས་དང་མཐུན་པར་བསྔགས་པ་མི་ཤིགས་རང་སྒྲ།.md",
+    "1-SOURCES-2/text/གྲུབ་ཆེན་ཁྱུང་བོའི་གདམས་པ་ངག་བྱིན་རླབས།.md",
+    "1-SOURCES-2/text/གཡུ་ཐོག་སྙིང་ཐིག་གི་བླ་སྒྲུབ་སྡུག་བསྔལ་མུན་སེལ་ཐུགས་རྗེའི་ཉི་འོད་ཀྱི་གསོལ་འདེབས།.md",
+    "1-SOURCES-2/text/གཡང་འགུགས་ལྷ་རྫས་ལྕགས་ཀྱུ།.md",
+    "1-SOURCES-2/text/གཟའ་བསང་།.md",
+    "1-SOURCES-2/text/གཞི་ལམ་འབྲས་བུའི་སྨོན་ལམ།.md",
+    "1-SOURCES-2/text/གཞི་བདག་གཏོར་འབུལ།.md",
+    "1-SOURCES-2/text/གཞི་བདག་གཏོར་མ།.md",
+    "1-SOURCES-2/text/གཙུག་ཏོར་རྣམ་རྒྱལ་མའི་བསྟོད་པ།.md",
+    "1-SOURCES-2/text/གཙུག་ཏོར་རྣམ་རྒྱལ་མའི་གཟུངས་རིང་།.md",
+    "1-SOURCES-2/text/གཙུག་ཏོར་གདུགས་དཀར་མོའི་རྒྱུན་ཁྱེར་འབར་བའི་ཐོག་བརྩེགས།.md",
+>>>>>>> origin/main
     "Untitled.canvas",
-    "Untitled 1.canvas",
-    "0-INBOX/Untitled.canvas"
+    "Untitled 1.base",
+    "Untitled.base"
   ]
 }
